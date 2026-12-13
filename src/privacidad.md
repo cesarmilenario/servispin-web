@@ -7,11 +7,9 @@ permalink: /privacidad/
 
 # Política de privacidad
 
-<p class="notice">Pendiente de completar con los datos del responsable (nombre o razón social y NIF).</p>
-
 ## Responsable del tratamiento
 
-[Nombre y apellidos o razón social], NIF [NIF]. Email de contacto: {{ site.email }}.
+César Augusto González Baldeblanquez, NIE Y7150874G. Domicilio: Calle Delicias, 42, Vecindario, Santa Lucía de Tirajana (Las Palmas). Email de contacto: {{ site.email }}.
 
 ## Qué datos recogemos y para qué
 

@@ -7,14 +7,12 @@ permalink: /aviso-legal/
 
 # Aviso legal
 
-<p class="notice">Pendiente de completar con los datos fiscales del titular (nombre o razón social, NIF y domicilio fiscal).</p>
-
 ## Titular del sitio web
 
 - **Nombre comercial:** {{ site.nombre }}
-- **Titular:** [Nombre y apellidos o razón social]
-- **NIF:** [NIF]
-- **Domicilio:** [Domicilio fiscal]
+- **Titular:** César Augusto González Baldeblanquez (trabajador autónomo)
+- **NIE:** Y7150874G
+- **Domicilio:** Calle Delicias, 42, Vecindario, Santa Lucía de Tirajana (Las Palmas)
 - **Email:** {{ site.email }}
 - **Teléfono:** {{ site.telefono }}
 
