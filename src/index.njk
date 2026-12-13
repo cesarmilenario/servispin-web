@@ -36,7 +36,7 @@ layout: base.njk
     <p class="sub">Trabajamos a domicilio en toda {{ site.zona }}.</p>
     <div class="grid">
       {% for s in site.servicios %}
-      <article class="card">
+      <article class="card servicio servicio--{{ s.icono }}">
         <div class="card__ico">{{ icono(s.icono) }}</div>
         <h3>{{ s.nombre }}</h3>
         <p>{{ s.descripcion }}</p>

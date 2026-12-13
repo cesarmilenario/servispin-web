@@ -210,3 +210,17 @@ h3 { font-size: 1.1rem; }
 .encargo__img { width: 100%; height: auto; border-radius: var(--r); box-shadow: 0 12px 32px rgba(11,37,69,.18); }
 .check__txt { font-weight: 500; color: var(--navy); }
 .check__txt em { font-style: normal; color: var(--muted); font-weight: 400; }
+
+/* Servicios: cada tarjeta con su color */
+.servicio { --c: #1565c0; --t: #eaf3fe; background: linear-gradient(165deg, var(--t) 0%, var(--t) 45%, color-mix(in srgb, var(--t) 40%, #fff) 100%); border-color: color-mix(in srgb, var(--c) 22%, #fff); border-top: 4px solid var(--c); }
+.servicio .card__ico { background: var(--c); color: #fff; }
+.servicio h3 { color: var(--navy); }
+.servicio:hover { box-shadow: 0 10px 26px color-mix(in srgb, var(--c) 18%, transparent); }
+.servicio--lavadora      { --c: #1565c0; --t: #e6f0fc; }
+.servicio--secadora      { --c: #ef6c00; --t: #fff1e3; }
+.servicio--lavavajillas  { --c: #00897b; --t: #e2f5f2; }
+.servicio--instalacion   { --c: #3949ab; --t: #e9ebf8; }
+.servicio--diagnostico   { --c: #0097a7; --t: #e0f6f8; }
+.servicio--mantenimiento { --c: #2e7d32; --t: #e7f4e8; }
+.servicio--remoto        { --c: #7b1fa2; --t: #f4e8f8; }
+.servicio .btn--pay { background: var(--c); }
