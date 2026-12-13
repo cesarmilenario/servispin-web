@@ -20,14 +20,15 @@
 4. **Preguntas de la reserva:** apellido, teléfono, marca del equipo (desplegable), descripción de la avería, dirección exacta y notas.
 5. Copia el enlace de tu página de reservas (por ejemplo `https://cal.com/servispin`) y pégalo en el panel, en el campo "Enlace de la agenda de citas". La web lo mostrará integrado. Mientras ese campo esté vacío, la web enseña botones de WhatsApp y teléfono para pedir cita.
 
-### 2. Publicar la web (gratis)
-1. Crea una cuenta en github.com y otra en netlify.com, **a tu nombre**.
-2. Sube esta carpeta a un repositorio de GitHub y conéctalo con Netlify. El comando de publicación y la carpeta de salida ya están configurados en `netlify.toml`.
-3. En `src/admin/config.yml`, cambia `USUARIO/servispin-web` por tu usuario y repositorio de GitHub.
-4. Netlify da el certificado SSL automáticamente y lo renueva solo.
+### 2. Dónde está publicada la web (gratis)
+- **Código y contenido:** GitHub, repositorio `cesarmilenario/servispin-web`. Cada cambio que guardas en el panel `/admin` se guarda aquí.
+- **Alojamiento:** Cloudflare Pages, proyecto `servispin-web` (Workers & Pages). Publica solo cada cambio de GitHub (unas 500 publicaciones al mes gratis). Comando `npm run build`, carpeta `_site`.
+- **Inicio de sesión del panel:** pasa por Netlify (proyecto `servispin-web`). No lo borres: no publica nada ni gasta créditos, solo sirve para entrar en `/admin`.
+- **Certificado SSL:** lo da Cloudflare y lo renueva solo.
 
 ### 3. Dominio
-Cuando recuperes el acceso a servispin.net, apunta el dominio a Netlify desde el panel de tu registrador.
+- **servispin.net** está comprado en Squarespace (renovación automática). Los DNS los lleva Cloudflare (nameservers `paislee` y `terry.ns.cloudflare.com`).
+- Para cambiar registros DNS (por ejemplo, para un correo @servispin.net), hazlo en Cloudflare → servispin.net → DNS, no en Squarespace.
 
 ## Para ver la web en tu ordenador
 ```bash
