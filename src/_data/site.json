@@ -203,11 +203,11 @@
   "venta": {
     "activo": true,
     "titulo": "Venta de electrodomésticos",
-    "subtitulo": "¿Necesitas una lavadora, secadora o lavavajillas nuevo? Dinos qué buscas y te enviamos las mejores opciones disponibles, con entrega e instalación en tu casa.",
+    "subtitulo": "¿Necesitas una lavadora, secadora o lavavajillas nuevo? Dinos qué buscas y te enviamos las mejores opciones disponibles. También te lo llevamos, lo instalamos y retiramos el viejo (servicio con coste aparte).",
     "pasos": [
       "Nos cuentas qué necesitas y tu presupuesto",
       "Te enviamos por WhatsApp opciones de varias marcas con precio",
-      "Te lo llevamos y lo instalamos en casa"
+      "Si quieres, te lo llevamos, lo instalamos y retiramos el viejo (se presupuesta aparte)"
     ],
     "productos": []
   }

@@ -78,6 +78,7 @@ layout: base.njk
         <label>Municipio
           <input name="municipio" type="text" placeholder="Ej.: Telde" required>
         </label>
+        <label class="check"><input type="checkbox" name="instalacion" value="si"> Quiero también entrega, instalación y retirada del viejo <span>(coste aparte)</span></label>
         <button class="btn btn--wa btn--block" type="submit">Enviar por WhatsApp</button>
         <p class="encargo__nota">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
       </form>
@@ -90,7 +91,8 @@ layout: base.njk
           "Presupuesto: " + f.get("presupuesto") + "\n" +
           (f.get("marca") ? "Marca preferida: " + f.get("marca") + "\n" : "") +
           (f.get("detalles") ? "Detalles: " + f.get("detalles") + "\n" : "") +
-          "Municipio: " + f.get("municipio");
+          "Municipio: " + f.get("municipio") +
+          (f.get("instalacion") ? "\nQuiero también entrega, instalación y retirada del viejo." : "");
         window.open("https://wa.me/{{ site.whatsapp }}?text=" + encodeURIComponent(t), "_blank", "noopener");
       });
     </script>

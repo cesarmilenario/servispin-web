@@ -203,3 +203,5 @@ h3 { font-size: 1.1rem; }
 .encargo__form input:focus, .encargo__form select:focus, .encargo__form textarea:focus { outline: 2px solid var(--blue); border-color: var(--blue); }
 .encargo__nota { margin: 0; font-size: .85rem; color: var(--muted); text-align: center; }
 @media (max-width: 820px) { .encargo { grid-template-columns: 1fr; } }
+.encargo__form label.check { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; }
+.encargo__form label.check input { margin-top: 4px; width: 18px; height: 18px; }
