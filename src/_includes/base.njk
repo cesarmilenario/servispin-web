@@ -29,6 +29,7 @@
     "image": "{{ site.url }}/img/logo-full.png",
     "telephone": "+34{{ site.telefono }}",
     "email": {{ site.email | json | safe }},
+    {% if site.google_maps %}"sameAs": [{{ site.google_maps | json | safe }}],{% endif %}
     "areaServed": { "@type": "AdministrativeArea", "name": "Gran Canaria" },
     "address": { "@type": "PostalAddress", "addressRegion": "Las Palmas", "addressCountry": "ES" },
     "openingHoursSpecification": [

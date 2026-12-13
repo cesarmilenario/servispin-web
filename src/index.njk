@@ -63,6 +63,7 @@ layout: base.njk
 <section id="opiniones" class="section">
   <div class="wrap">
     <h2>Lo que dicen nuestros clientes</h2>
+    {% if site.google_maps %}<p class="sub"><a href="{{ site.google_maps }}" target="_blank" rel="noopener">Ver todas las opiniones en Google →</a></p>{% endif %}
     <div class="grid">
       {% for t in site.testimonios %}
       <figure class="card quote">
@@ -134,6 +135,7 @@ layout: base.njk
       <a class="contact__item" href="tel:+34{{ site.telefono }}"><span>Teléfono</span><strong>{{ site.telefono }}</strong></a>
       <a class="contact__item" href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener"><span>WhatsApp</span><strong>{{ site.telefono }}</strong></a>
       <a class="contact__item" href="mailto:{{ site.email }}"><span>Email</span><strong>{{ site.email }}</strong></a>
+      {% if site.google_maps %}<a class="contact__item" href="{{ site.google_maps }}" target="_blank" rel="noopener"><span>Google</span><strong>Ver ficha y opiniones</strong></a>{% endif %}
     </div>
   </div>
 </section>

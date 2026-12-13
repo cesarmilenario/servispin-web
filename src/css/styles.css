@@ -96,7 +96,7 @@ h3 { font-size: 1.1rem; }
 .hours tr:last-child th, .hours tr:last-child td { border-bottom: 0; }
 .hours th { font-weight: 600; }
 
-.contact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
 .contact__item { display: block; padding: 22px; border: 1px solid var(--line); border-radius: var(--r); text-decoration: none; color: var(--ink); overflow-wrap: anywhere; }
 .contact__item:hover { border-color: var(--blue); }
 .contact__item span { display: block; color: var(--muted); font-size: .9rem; }
