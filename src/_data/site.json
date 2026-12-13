@@ -33,6 +33,7 @@
     "telefono_texto": "El único teléfono autorizado es el",
     "imagen": "/img/aviso-cesar.webp"
   },
+  "servicios_imagen": "/img/servicios-taller.webp",
   "servicios": [
     {
       "nombre": "Reparación de lavadora",

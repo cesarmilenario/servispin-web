@@ -53,6 +53,7 @@ collections:
               - { name: subtitulo, label: Texto bajo el título, widget: text }
               - { name: puntos, label: Puntos destacados, widget: list, field: { name: punto, label: Punto, widget: string } }
               - { name: imagen, label: "Imagen de fondo (opcional)", widget: image, required: false, hint: "Mejor una foto apaisada. Se le pone un velo azul encima para que el texto se lea bien." }
+          - { name: servicios_imagen, label: "Imagen sobre los servicios (opcional)", widget: image, required: false, hint: "Mejor una foto ancha. Si la dejas vacía, no se muestra." }
           - name: servicios
             label: Servicios
             widget: list

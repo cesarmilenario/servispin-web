@@ -53,6 +53,7 @@ layout: base.njk
   <div class="wrap">
     <h2>Nuestros servicios</h2>
     <p class="sub">Trabajamos a domicilio en toda {{ site.zona }}.</p>
+    {% if site.servicios_imagen %}<img class="banner-img" src="{{ site.servicios_imagen }}" alt="Reparación de lavadora con diagnóstico técnico" width="1493" height="640" loading="lazy">{% endif %}
     <div class="grid">
       {% for s in site.servicios %}
       <article class="card servicio servicio--{{ s.icono }}">
