@@ -268,3 +268,6 @@ h3 { font-size: 1.1rem; }
 .elegir__txt small { color: var(--muted); font-size: .88rem; margin-top: 2px; }
 .elegir__go { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--c); font-weight: 800; border: 1px solid color-mix(in srgb, var(--c) 30%, #fff); }
 .elegir__alt { margin: 16px 0 0; font-size: .92rem; color: var(--muted); }
+
+/* Pasos 1, 2, 3 con fondo azul claro */
+.steps li, .encargo__pasos li { background: linear-gradient(165deg, #e3f0fd 0%, #eef6fe 100%); border-color: #c4ddf6; border-top: 4px solid var(--blue); }
