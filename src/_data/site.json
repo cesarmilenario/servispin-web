@@ -26,14 +26,6 @@
     ],
     "imagen": "/img/portada-lavadora.webp"
   },
-  "autorizado": {
-    "activo": true,
-    "titulo": "¡Atención clientes!",
-    "texto": "En ServiSpin las reparaciones las hace solo su propietario, César. Si alguien te llama en nombre de ServiSpin desde otro número, no es de confianza.",
-    "telefono_texto": "El único teléfono autorizado es el",
-    "imagen": "/img/aviso-cesar.webp"
-  },
-  "servicios_imagen": "/img/servicios-taller.webp",
   "servicios": [
     {
       "nombre": "Reparación de lavadora",
@@ -83,88 +75,6 @@
       "descripcion": "Videollamada de 20 minutos con un técnico. Muchas averías se resuelven sin necesidad de visita.",
       "precio": "20 €",
       "pago_url": "https://pay.sumup.com/r/s/QNFH0861"
-    }
-  ],
-  "marcas": [
-    "Bosch",
-    "Siemens",
-    "Balay",
-    "AEG",
-    "Electrolux",
-    "Zanussi",
-    "Whirlpool",
-    "Indesit",
-    "Candy",
-    "Hoover",
-    "Beko",
-    "Samsung",
-    "LG",
-    "Teka",
-    "Fagor",
-    "Miele",
-    "Haier",
-    "Hisense",
-    "Smeg",
-    "Otras marcas"
-  ],
-  "municipios": [
-    "Agaete",
-    "Agüimes",
-    "Artenara",
-    "Arucas",
-    "Firgas",
-    "Gáldar",
-    "Ingenio",
-    "La Aldea de San Nicolás",
-    "Las Palmas de Gran Canaria",
-    "Mogán",
-    "Moya",
-    "San Bartolomé de Tirajana",
-    "Santa Brígida",
-    "Santa Lucía de Tirajana",
-    "Santa María de Guía",
-    "Tejeda",
-    "Telde",
-    "Teror",
-    "Valleseco",
-    "Valsequillo",
-    "Vega de San Mateo"
-  ],
-  "horario": [
-    {
-      "dias": "Lunes",
-      "horas": "10:00 – 20:00"
-    },
-    {
-      "dias": "Martes a jueves",
-      "horas": "10:00 – 20:30"
-    },
-    {
-      "dias": "Viernes",
-      "horas": "10:00 – 19:00"
-    },
-    {
-      "dias": "Sábados",
-      "horas": "10:00 – 14:00"
-    },
-    {
-      "dias": "Domingos",
-      "horas": "Solo urgencias (llámanos)"
-    }
-  ],
-  "pasos_imagen": "/img/como-funciona.webp",
-  "pasos": [
-    {
-      "titulo": "Reserva tu cita",
-      "texto": "Elige el servicio, el día y la hora que mejor te vengan y cuéntanos qué le pasa a tu equipo."
-    },
-    {
-      "titulo": "Te confirmamos",
-      "texto": "Revisamos tu solicitud y te llega la confirmación por email. Si hace falta, te llamamos."
-    },
-    {
-      "titulo": "Vamos a tu casa",
-      "texto": "El técnico acude a tu domicilio a la hora acordada con todo lo necesario."
     }
   ],
   "destacados": [
@@ -219,7 +129,97 @@
       "Te enviamos por WhatsApp opciones de varias marcas con precio",
       "Te lo llevamos e instalamos (se presupuesta aparte) y retiramos el viejo gratis"
     ],
-    "imagen": "/img/venta-servispin.webp",
+    "imagen": "/img/subidas/choose-us.png",
     "productos": []
+  },
+  "pasos": [
+    {
+      "titulo": "Reserva tu cita",
+      "texto": "Elige el servicio, el día y la hora que mejor te vengan y cuéntanos qué le pasa a tu equipo."
+    },
+    {
+      "titulo": "Te confirmamos",
+      "texto": "Revisamos tu solicitud y te llega la confirmación por email. Si hace falta, te llamamos."
+    },
+    {
+      "titulo": "Vamos a tu casa",
+      "texto": "El técnico acude a tu domicilio a la hora acordada con todo lo necesario."
+    }
+  ],
+  "horario": [
+    {
+      "dias": "Lunes",
+      "horas": "10:00 – 20:00"
+    },
+    {
+      "dias": "Martes a jueves",
+      "horas": "10:00 – 20:30"
+    },
+    {
+      "dias": "Viernes",
+      "horas": "10:00 – 19:00"
+    },
+    {
+      "dias": "Sábados",
+      "horas": "10:00 – 14:00"
+    },
+    {
+      "dias": "Domingos",
+      "horas": "Solo urgencias (llámanos)"
+    }
+  ],
+  "marcas": [
+    "Bosch",
+    "Siemens",
+    "Balay",
+    "AEG",
+    "Electrolux",
+    "Zanussi",
+    "Whirlpool",
+    "Indesit",
+    "Candy",
+    "Hoover",
+    "Beko",
+    "Samsung",
+    "LG",
+    "Teka",
+    "Fagor",
+    "Miele",
+    "Haier",
+    "Hisense",
+    "Smeg",
+    "Otras marcas"
+  ],
+  "municipios": [
+    "Agaete",
+    "Agüimes",
+    "Artenara",
+    "Arucas",
+    "Firgas",
+    "Gáldar",
+    "Ingenio",
+    "La Aldea de San Nicolás",
+    "Las Palmas de Gran Canaria",
+    "Mogán",
+    "Moya",
+    "San Bartolomé de Tirajana",
+    "Santa Brígida",
+    "Santa Lucía de Tirajana",
+    "Santa María de Guía",
+    "Tejeda",
+    "Telde",
+    "Teror",
+    "Valleseco",
+    "Valsequillo",
+    "Vega de San Mateo"
+  ],
+  "pasos_imagen": "/img/como-funciona.webp",
+  "servicios_imagen": "/img/servicios-taller.webp",
+  "autorizado": {
+    "activo": true,
+    "titulo": "¡Atención clientes!",
+    "texto": "En ServiSpin las reparaciones las hace solo su propietario, César. Si alguien te llama en nombre de ServiSpin desde otro número, no es de confianza.",
+    "telefono_texto": "El único teléfono autorizado es el",
+    "imagen": "/img/aviso-cesar.webp"
   }
 }
