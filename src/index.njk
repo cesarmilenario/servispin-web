@@ -5,27 +5,27 @@ layout: base.njk
 {% set waTexto = "Hola, quiero pedir una cita para un servicio técnico" %}
 
 <section class="hero">
-  <div class="wrap hero__in">
-    <div class="hero__txt">
+  <div class="wrap">
+    <div class="hero__card">
+      <img class="hero__logo" src="/img/logo-icon-blanco.webp" alt="" width="72" height="59">
+      <p class="hero__brand">{{ site.nombre }}</p>
       <h1>{{ site.hero.titulo }}</h1>
       <p class="lead">{{ site.hero.subtitulo }}</p>
-      <div class="cta">
-        <a class="btn" href="#reservar">Reservar cita</a>
-        <a class="btn btn--wa" href="https://wa.me/{{ site.whatsapp }}?text={{ waTexto | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="btn btn--ghost" href="tel:+34{{ site.telefono }}">Llamar {{ site.telefono }}</a>
-      </div>
-      <ul class="checks">
-        {% for p in site.hero.puntos %}<li>{{ p }}</li>{% endfor %}
-      </ul>
       {% if site.destacados.length or site.garantia %}
       <ul class="stats">
         {% for d in site.destacados %}<li><strong>{{ d.cifra }}</strong> {{ d.texto }}</li>{% endfor %}
         {% if site.garantia %}<li class="stats__g">{{ site.garantia }}</li>{% endif %}
       </ul>
       {% endif %}
-    </div>
-    <div class="hero__logo">
-      <img src="/img/logo-full.webp" alt="Logotipo de {{ site.nombre }}" width="400" height="276" fetchpriority="high">
+      <div class="hero__btns">
+        <a class="btn btn--wa" href="https://wa.me/{{ site.whatsapp }}?text={{ waTexto | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn--white" href="#reservar">Agendar cita</a>
+        <a class="btn btn--purple" href="#reservar">Videollamada</a>
+        <a class="btn btn--outline" href="tel:+34{{ site.telefono }}">Llamar {{ site.telefono }}</a>
+      </div>
+      <ul class="checks">
+        {% for p in site.hero.puntos %}<li>{{ p }}</li>{% endfor %}
+      </ul>
     </div>
   </div>
 </section>

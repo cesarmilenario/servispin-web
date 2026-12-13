@@ -27,6 +27,15 @@ collections:
           - { name: zona, label: Zona, widget: string }
           - { name: calcom, label: "Usuario de la agenda Cal.com", widget: string, required: false, hint: "Lo que va después de cal.com/ (por ejemplo: servispin). Si lo dejas vacío, la web muestra botones de WhatsApp y teléfono para pedir cita." }
           - { name: google_maps, label: "Enlace a tu ficha de Google Maps", widget: string, required: false }
+          - name: aviso
+            label: "Franja de aviso (arriba del todo)"
+            widget: object
+            fields:
+              - { name: activo, label: "Mostrar", widget: boolean, default: true }
+              - { name: destacado, label: "Texto destacado (ej. Nuevo:)", widget: string, required: false }
+              - { name: texto, label: "Texto", widget: string }
+              - { name: enlace, label: "Enlace", widget: string, required: false }
+              - { name: enlace_texto, label: "Texto del enlace", widget: string, required: false }
           - name: hero
             label: Portada
             widget: object

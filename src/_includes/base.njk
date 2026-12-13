@@ -16,6 +16,7 @@
   <meta property="og:description" content="{{ description or site.descripcion_seo }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:image" content="{{ site.url }}/img/og.png">
+  <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css">
   {% if page.url == "/" %}
   <script type="application/ld+json">
@@ -44,17 +45,27 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
+  {% if site.aviso and site.aviso.activo %}
+  <div class="topbar">
+    <div class="wrap topbar__in">
+      {% if site.aviso.destacado %}<strong>{{ site.aviso.destacado }}</strong>{% endif %}
+      <span>{{ site.aviso.texto }}</span>
+      {% if site.aviso.enlace %}<a href="{{ site.aviso.enlace if site.aviso.enlace[0] != '#' else '/' + site.aviso.enlace }}">{{ site.aviso.enlace_texto or 'Saber más →' }}</a>{% endif %}
+    </div>
+  </div>
+  {% endif %}
   <header class="header">
     <div class="wrap header__in">
       <a class="brand" href="/" aria-label="{{ site.nombre }}, inicio">
-        <img src="/img/logo-icon.webp" alt="" width="44" height="36">
+        <img src="/img/logo-icon-blanco.webp" alt="" width="40" height="33">
         <span>{{ site.nombre }}</span>
       </a>
       <nav class="nav" aria-label="Principal">
         <a href="/#servicios">Servicios</a>
+        {% if site.testimonios.length %}<a href="/#opiniones">Opiniones</a>{% endif %}
         <a href="/#zona">Zona</a>
         <a href="/#contacto">Contacto</a>
-        <a class="btn btn--sm" href="/#reservar">Reservar cita</a>
+        <a class="btn btn--sm btn--green" href="/#reservar">Agendar cita</a>
       </nav>
     </div>
   </header>
