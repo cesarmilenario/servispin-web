@@ -17,7 +17,7 @@ César Augusto González Baldeblanquez (trabajador autónomo), con nombre comerc
 ## Cómo se hace un pedido
 
 1. Nos indicas qué electrodoméstico necesitas, a través del formulario de la web, por WhatsApp o por teléfono.
-2. Te enviamos una o varias opciones con su **presupuesto por escrito** (por WhatsApp o email). En él figuran el modelo, el precio final y, si los pides, los servicios de entrega, instalación y retirada.
+2. Te enviamos una o varias opciones con su **presupuesto por escrito** (por WhatsApp o email). En él figuran el modelo, el precio final y, si los pides, los servicios de entrega e instalación.
 3. El pedido queda confirmado cuando **aceptas el presupuesto** y realizas el pago o la señal que se indique en él.
 
 La información de la web es orientativa. El precio y la disponibilidad válidos son los del presupuesto.
@@ -25,7 +25,7 @@ La información de la web es orientativa. El precio y la disponibilidad válidos
 ## Precios y pago
 
 - Los precios del presupuesto son finales e incluyen los impuestos aplicables (IGIC).
-- La **entrega a domicilio, la instalación y la retirada del aparato usado** se indican en el presupuesto como conceptos aparte.
+- La **entrega a domicilio y la instalación** se indican en el presupuesto como conceptos aparte. La **retirada del aparato usado es gratuita**.
 - Formas de pago: tarjeta (enlace de pago o datáfono), transferencia o efectivo, según se indique en el presupuesto.
 
 ## Entrega
@@ -36,7 +36,7 @@ La información de la web es orientativa. El precio y la disponibilidad válidos
 
 ## Retirada del aparato usado
 
-Al entregar un aparato nuevo podemos recoger el aparato usado de tipo equivalente para llevarlo a su reciclaje, conforme a la normativa de residuos de aparatos eléctricos y electrónicos (Real Decreto 110/2015).
+Al entregar un aparato nuevo, recogemos **gratis** el aparato usado de tipo equivalente para llevarlo a su reciclaje, conforme a la normativa de residuos de aparatos eléctricos y electrónicos (Real Decreto 110/2015).
 
 ## Derecho de desistimiento (devolución en 14 días)
 
