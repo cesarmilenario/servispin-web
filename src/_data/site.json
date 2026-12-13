@@ -23,7 +23,8 @@
       "Servicio a domicilio",
       "Todos los municipios de Gran Canaria",
       "Todas las marcas"
-    ]
+    ],
+    "imagen": "/img/portada-lavadora.webp"
   },
   "autorizado": {
     "activo": true,

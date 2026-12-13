@@ -236,3 +236,12 @@ h3 { font-size: 1.1rem; }
 .autorizado__tel a { color: #4fc3f7; white-space: nowrap; text-decoration: none; font-size: 1.5rem; }
 .autorizado__btns { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 6px; }
 @media (max-width: 820px) { .autorizado__in { grid-template-columns: 1fr; gap: 24px; } .autorizado__img { max-width: 420px; margin: 0 auto; } }
+
+/* Portada con foto de fondo */
+.hero--img {
+  background:
+    linear-gradient(160deg, rgba(21,101,192,.38) 0%, rgba(13,71,161,.25) 50%, rgba(40,53,147,.45) 100%),
+    var(--hero-img) center / cover no-repeat, #1565c0;
+}
+.hero--img .hero__card { background: rgba(8,28,58,.55); border-color: rgba(255,255,255,.3); backdrop-filter: blur(2px); }
+.hero--img h1, .hero--img .lead { text-shadow: 0 2px 12px rgba(0,0,0,.45); }

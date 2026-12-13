@@ -4,7 +4,7 @@ layout: base.njk
 {% from "icono.njk" import icono %}
 {% set waTexto = "Hola, quiero pedir una cita para un servicio técnico" %}
 
-<section class="hero">
+<section class="hero{% if site.hero.imagen %} hero--img{% endif %}"{% if site.hero.imagen %} style="--hero-img: url('{{ site.hero.imagen }}')"{% endif %}>
   <div class="wrap">
     <div class="hero__card">
       <img class="hero__logo" src="/img/logo-icon-blanco.webp" alt="" width="72" height="59">
