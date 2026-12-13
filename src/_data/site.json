@@ -25,6 +25,13 @@
       "Todas las marcas"
     ]
   },
+  "autorizado": {
+    "activo": true,
+    "titulo": "¡Atención clientes!",
+    "texto": "En ServiSpin las reparaciones las hace solo su propietario, César. Si alguien te llama en nombre de ServiSpin desde otro número, no es de confianza.",
+    "telefono_texto": "El único teléfono autorizado es el",
+    "imagen": "/img/aviso-cesar.webp"
+  },
   "servicios": [
     {
       "nombre": "Reparación de lavadora",

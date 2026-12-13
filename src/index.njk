@@ -30,6 +30,25 @@ layout: base.njk
   </div>
 </section>
 
+{% set au = site.autorizado %}
+{% if au and au.activo %}
+<section class="autorizado" aria-labelledby="autorizado-t">
+  <div class="wrap autorizado__in">
+    {% if au.imagen %}<img class="autorizado__img" src="{{ au.imagen }}" alt="César, técnico de {{ site.nombre }}" width="800" height="798" loading="lazy">{% endif %}
+    <div class="autorizado__txt">
+      <p class="autorizado__tag">Aviso importante</p>
+      <h2 id="autorizado-t">{{ au.titulo }}</h2>
+      <p>{{ au.texto }}</p>
+      <p class="autorizado__tel">{{ au.telefono_texto }} <a href="tel:+34{{ site.telefono }}">{{ site.telefono | replace(r/(\d{3})(\d{2})(\d{2})(\d{2})/, "$1 $2 $3 $4") }}</a></p>
+      <div class="autorizado__btns">
+        <a class="btn btn--green" href="tel:+34{{ site.telefono }}">Llamar</a>
+        <a class="btn btn--wa" href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section id="servicios" class="section">
   <div class="wrap">
     <h2>Nuestros servicios</h2>

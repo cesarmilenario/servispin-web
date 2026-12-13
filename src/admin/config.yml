@@ -36,6 +36,15 @@ collections:
               - { name: texto, label: "Texto", widget: string }
               - { name: enlace, label: "Enlace", widget: string, required: false }
               - { name: enlace_texto, label: "Texto del enlace", widget: string, required: false }
+          - name: autorizado
+            label: "Aviso: único técnico y teléfono autorizado"
+            widget: object
+            fields:
+              - { name: activo, label: "Mostrar", widget: boolean, default: true }
+              - { name: titulo, label: "Título", widget: string }
+              - { name: texto, label: "Texto", widget: text }
+              - { name: telefono_texto, label: "Frase antes del teléfono", widget: string, hint: "El número se pone solo (el de Datos de contacto)." }
+              - { name: imagen, label: "Imagen", widget: image, required: false }
           - name: hero
             label: Portada
             widget: object
