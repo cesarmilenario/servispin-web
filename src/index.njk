@@ -1,0 +1,109 @@
+---
+layout: base.njk
+---
+{% from "icono.njk" import icono %}
+{% set waTexto = "Hola, quiero pedir una cita para un servicio técnico" %}
+
+<section class="hero">
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <h1>{{ site.hero.titulo }}</h1>
+      <p class="lead">{{ site.hero.subtitulo }}</p>
+      <div class="cta">
+        <a class="btn" href="#reservar">Reservar cita</a>
+        <a class="btn btn--wa" href="https://wa.me/{{ site.whatsapp }}?text={{ waTexto | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn--ghost" href="tel:+34{{ site.telefono }}">Llamar {{ site.telefono }}</a>
+      </div>
+      <ul class="checks">
+        {% for p in site.hero.puntos %}<li>{{ p }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div class="hero__logo">
+      <img src="/img/logo-full.webp" alt="Logotipo de {{ site.nombre }}" width="400" height="276" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section id="servicios" class="section">
+  <div class="wrap">
+    <h2>Nuestros servicios</h2>
+    <p class="sub">Trabajamos a domicilio en toda {{ site.zona }}.</p>
+    <div class="grid">
+      {% for s in site.servicios %}
+      <article class="card">
+        <div class="card__ico">{{ icono(s.icono) }}</div>
+        <h3>{{ s.nombre }}</h3>
+        <p>{{ s.descripcion }}</p>
+        {% if s.precio %}<p class="price">{{ s.precio }}</p>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <h2>Cómo funciona</h2>
+    <ol class="steps">
+      {% for p in site.pasos %}
+      <li><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section id="reservar" class="section">
+  <div class="wrap">
+    <h2>Reserva tu cita</h2>
+    {% if site.reserva_url %}
+    <p class="sub">Elige servicio, día y hora. Te confirmaremos la cita por email.</p>
+    <div class="booking">
+      <iframe src="{{ site.reserva_url }}" title="Reservar cita con {{ site.nombre }}" loading="lazy"></iframe>
+    </div>
+    {% else %}
+    <div class="booking booking--empty">
+      <p>Pide tu cita por WhatsApp o por teléfono. Indícanos el servicio, la marca del equipo, qué le pasa y tu dirección.</p>
+      <div class="cta">
+        <a class="btn btn--wa" href="https://wa.me/{{ site.whatsapp }}?text={{ waTexto | urlencode }}" target="_blank" rel="noopener">Pedir cita por WhatsApp</a>
+        <a class="btn btn--ghost" href="tel:+34{{ site.telefono }}">Llamar {{ site.telefono }}</a>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section id="zona" class="section section--alt">
+  <div class="wrap two">
+    <div>
+      <h2>Zona de servicio</h2>
+      <p class="sub">Vamos a tu domicilio en todos los municipios de {{ site.zona }}.</p>
+      <ul class="tags">
+        {% for m in site.municipios %}<li>{{ m }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2>Horario</h2>
+      <table class="hours">
+        {% for h in site.horario %}
+        <tr><th scope="row">{{ h.dias }}</th><td>{{ h.horas }}</td></tr>
+        {% endfor %}
+      </table>
+      <h2 class="mt">Marcas</h2>
+      <ul class="tags tags--brands">
+        {% for m in site.marcas %}<li>{{ m }}</li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="section">
+  <div class="wrap">
+    <h2>Contacto</h2>
+    <p class="sub">Servicio exclusivamente a domicilio. Escríbenos o llámanos y te atendemos lo antes posible.</p>
+    <div class="contact">
+      <a class="contact__item" href="tel:+34{{ site.telefono }}"><span>Teléfono</span><strong>{{ site.telefono }}</strong></a>
+      <a class="contact__item" href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener"><span>WhatsApp</span><strong>{{ site.telefono }}</strong></a>
+      <a class="contact__item" href="mailto:{{ site.email }}"><span>Email</span><strong>{{ site.email }}</strong></a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,69 @@
+# Panel de administración (Decap CMS). Se abre en tusitio/admin/
+backend:
+  name: github
+  repo: cesarmilenario/servispin-web   # se rellena al publicar la web
+  branch: main
+
+locale: es
+media_folder: src/img/subidas
+public_folder: /img/subidas
+
+collections:
+  - name: ajustes
+    label: Contenido de la web
+    files:
+      - name: site
+        label: Textos, servicios y contacto
+        file: src/_data/site.json
+        fields:
+          - { name: nombre, label: Nombre de la empresa, widget: string }
+          - { name: url, label: Dirección de la web, widget: string }
+          - { name: titulo_seo, label: "Título en Google", widget: string, hint: "Lo que sale en azul en los resultados de Google. Máx. 60 caracteres aprox." }
+          - { name: descripcion_seo, label: "Descripción en Google", widget: text, hint: "Máx. 155 caracteres aprox." }
+          - { name: telefono, label: Teléfono, widget: string }
+          - { name: whatsapp, label: "WhatsApp (con 34 delante, sin espacios ni +)", widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: zona, label: Zona, widget: string }
+          - { name: reserva_url, label: "Enlace de la agenda de citas (Cal.com)", widget: string, required: false, hint: "Si lo dejas vacío, la web muestra botones de WhatsApp y teléfono para pedir cita." }
+          - name: hero
+            label: Portada
+            widget: object
+            fields:
+              - { name: titulo, label: Título principal, widget: string }
+              - { name: subtitulo, label: Texto bajo el título, widget: text }
+              - { name: puntos, label: Puntos destacados, widget: list, field: { name: punto, label: Punto, widget: string } }
+          - name: servicios
+            label: Servicios
+            widget: list
+            summary: "{{fields.nombre}}"
+            fields:
+              - { name: nombre, label: Nombre, widget: string }
+              - { name: descripcion, label: Descripción, widget: text }
+              - { name: precio, label: "Precio (opcional)", widget: string, required: false }
+              - name: icono
+                label: Icono
+                widget: select
+                options:
+                  - { label: Lavadora, value: lavadora }
+                  - { label: Secadora, value: secadora }
+                  - { label: Lavavajillas, value: lavavajillas }
+                  - { label: Herramienta, value: instalacion }
+                  - { label: Lupa, value: diagnostico }
+                  - { label: Escudo, value: mantenimiento }
+                  - { label: Pantalla, value: remoto }
+          - name: pasos
+            label: Cómo funciona
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { name: titulo, label: Título, widget: string }
+              - { name: texto, label: Texto, widget: text }
+          - name: horario
+            label: Horario
+            widget: list
+            summary: "{{fields.dias}}: {{fields.horas}}"
+            fields:
+              - { name: dias, label: Días, widget: string }
+              - { name: horas, label: Horas, widget: string }
+          - { name: marcas, label: Marcas, widget: list, field: { name: marca, label: Marca, widget: string } }
+          - { name: municipios, label: Municipios, widget: list, field: { name: municipio, label: Municipio, widget: string } }
