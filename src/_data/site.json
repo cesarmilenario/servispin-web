@@ -74,7 +74,12 @@
       "icono": "remoto",
       "descripcion": "Videollamada de 20 minutos con un técnico. Muchas averías se resuelven sin necesidad de visita.",
       "precio": "20 €",
-      "pago_url": "https://pay.sumup.com/r/s/QNFH0861"
+      "reserva": "asistencia-tecnica-remota",
+      "pasos_reserva": [
+        "Elige día y hora",
+        "Rellena tus datos y paga 20 €",
+        "Te confirmamos la cita y te enviamos el enlace de la videollamada"
+      ]
     }
   ],
   "destacados": [

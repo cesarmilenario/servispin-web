@@ -61,7 +61,10 @@ layout: base.njk
         <h3>{{ s.nombre }}</h3>
         <p>{{ s.descripcion }}</p>
         {% if s.precio %}<p class="price">{{ s.precio }}</p>{% endif %}
-        {% if s.pago_url %}<a class="btn btn--sm btn--pay" href="{{ s.pago_url }}" target="_blank" rel="noopener">Pagar {{ s.precio }}</a>{% endif %}
+        {% if s.reserva and site.calcom %}
+        {% if s.pasos_reserva %}<ol class="pasos-mini">{% for p in s.pasos_reserva %}<li>{{ p }}</li>{% endfor %}</ol>{% endif %}
+        <a class="btn btn--sm btn--pay" href="https://cal.com/{{ site.calcom }}/{{ s.reserva }}" target="_blank" rel="noopener">Reservar y pagar {{ s.precio }}</a>
+        {% elif s.pago_url %}<a class="btn btn--sm btn--pay" href="{{ s.pago_url }}" target="_blank" rel="noopener">Pagar {{ s.precio }}</a>{% endif %}
       </article>
       {% endfor %}
     </div>

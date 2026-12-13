@@ -63,6 +63,8 @@ collections:
               - { name: descripcion, label: Descripción, widget: text }
               - { name: precio, label: "Precio (opcional)", widget: string, required: false }
               - { name: pago_url, label: "Enlace de pago (opcional)", widget: string, required: false, hint: "Si lo rellenas, sale un botón 'Pagar' en este servicio." }
+              - { name: reserva, label: "Reserva directa con pago (opcional)", widget: string, required: false, hint: "Lo que va después de cal.com/servispin/ (ej.: asistencia-tecnica-remota). Sale un botón 'Reservar y pagar' que abre ese servicio de la agenda." }
+              - { name: pasos_reserva, label: "Pasos de la reserva (opcional)", widget: list, required: false, field: { name: paso, label: Paso, widget: string } }
               - name: icono
                 label: Icono
                 widget: select

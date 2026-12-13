@@ -247,3 +247,6 @@ h3 { font-size: 1.1rem; }
 .hero--img h1, .hero--img .lead { text-shadow: 0 2px 12px rgba(0,0,0,.45); }
 .banner-img { display: block; width: 100%; aspect-ratio: 1493 / 560; object-fit: cover; border-radius: 18px; margin: 4px 0 26px; box-shadow: 0 12px 32px rgba(11,37,69,.14); }
 @media (max-width: 640px) { .banner-img { aspect-ratio: 4 / 3; object-position: 55% center; } }
+.pasos-mini { margin: 10px 0 14px; padding-left: 1.2em; font-size: .93rem; color: var(--ink); }
+.pasos-mini li { margin: 3px 0; }
+.pasos-mini li::marker { color: var(--c, var(--blue)); font-weight: 800; }
