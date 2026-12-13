@@ -199,5 +199,10 @@
       "lugar": "",
       "estrellas": 5
     }
-  ]
+  ],
+  "venta": {
+    "titulo": "Venta de electrodomésticos",
+    "subtitulo": "Lavadoras, secadoras y lavavajillas nuevos. Te lo llevamos e instalamos en casa.",
+    "productos": []
+  }
 }

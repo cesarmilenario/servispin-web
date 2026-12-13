@@ -48,6 +48,31 @@ layout: base.njk
   </div>
 </section>
 
+{% if site.venta and site.venta.productos.length %}
+<section id="venta" class="section section--alt">
+  <div class="wrap">
+    <h2>{{ site.venta.titulo }}</h2>
+    <p class="sub">{{ site.venta.subtitulo }}</p>
+    <div class="grid grid--products">
+      {% for pr in site.venta.productos %}
+      <article class="card product{% if pr.estado == 'Agotado' %} product--off{% endif %}">
+        <div class="product__img">
+          {% if pr.imagen %}<img src="{{ pr.imagen }}" alt="{{ pr.nombre }}" loading="lazy">{% else %}<span aria-hidden="true">{{ icono('lavavajillas' if pr.categoria == 'Lavavajillas' else ('secadora' if pr.categoria == 'Secadora' else 'lavadora')) }}</span>{% endif %}
+          {% if pr.estado %}<span class="badge badge--{{ pr.estado | lower | replace(' ', '-') }}">{{ pr.estado }}</span>{% endif %}
+        </div>
+        <p class="product__cat">{{ pr.categoria }}</p>
+        <h3>{{ pr.nombre }}</h3>
+        {% if pr.caracteristicas.length %}<ul class="product__feat">{% for c in pr.caracteristicas %}<li>{{ c }}</li>{% endfor %}</ul>{% endif %}
+        <p class="product__price">{% if pr.precio_anterior %}<s>{{ pr.precio_anterior }}</s> {% endif %}<strong>{{ pr.precio }}</strong></p>
+        {% if pr.nota %}<p class="product__note">{{ pr.nota }}</p>{% endif %}
+        {% if pr.estado != 'Agotado' %}<a class="btn btn--wa btn--block" href="https://wa.me/{{ site.whatsapp }}?text={{ ('Hola, me interesa: ' + pr.nombre + ' (' + pr.precio + ')') | urlencode }}" target="_blank" rel="noopener">Lo quiero</a>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="section section--alt">
   <div class="wrap">
     <h2>Cómo funciona</h2>

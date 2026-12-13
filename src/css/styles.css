@@ -174,3 +174,20 @@ h3 { font-size: 1.1rem; }
 .rating { margin-right: 10px; color: var(--navy); }
 .rating strong { font-size: 1.3rem; }
 .rating .stars { display: inline; margin: 0 4px; }
+
+/* Venta */
+.grid--products { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.product { display: flex; flex-direction: column; }
+.product__img { position: relative; aspect-ratio: 1; background: #f5f9ff; border-radius: 10px; display: grid; place-items: center; margin-bottom: 14px; overflow: hidden; color: var(--blue); }
+.product__img img { width: 100%; height: 100%; object-fit: contain; }
+.product__img .ico { width: 72px; height: 72px; }
+.product__cat { margin: 0 0 2px !important; font-size: .82rem !important; text-transform: uppercase; letter-spacing: .05em; color: var(--blue) !important; font-weight: 700; }
+.product__feat { margin: 0 0 12px; padding-left: 18px; color: var(--muted); font-size: .93rem; }
+.product__price { margin: auto 0 4px !important; font-size: 1.5rem !important; color: var(--navy) !important; }
+.product__price s { font-size: 1rem; color: var(--muted); margin-right: 6px; }
+.product__note { margin: 0 0 12px !important; color: var(--wa) !important; font-weight: 600; font-size: .92rem !important; }
+.btn--block { width: 100%; }
+.badge { position: absolute; top: 10px; left: 10px; font-size: .78rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: #d1fae5; color: #065f46; }
+.badge--por-encargo { background: #fef3c7; color: #92400e; }
+.badge--agotado { background: #fee2e2; color: #991b1b; }
+.product--off { opacity: .65; }

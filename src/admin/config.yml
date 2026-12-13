@@ -85,6 +85,26 @@ collections:
               - { name: nombre, label: "Nombre o iniciales", widget: string }
               - { name: lugar, label: "Municipio (opcional)", widget: string, required: false }
               - { name: estrellas, label: "Estrellas (1 a 5)", widget: number, min: 1, max: 5, required: false }
+          - name: venta
+            label: "Venta de electrodomésticos"
+            widget: object
+            fields:
+              - { name: titulo, label: Título de la sección, widget: string }
+              - { name: subtitulo, label: Texto bajo el título, widget: text }
+              - name: productos
+                label: Productos
+                widget: list
+                required: false
+                summary: "{{fields.nombre}} · {{fields.precio}}"
+                fields:
+                  - { name: nombre, label: "Nombre (marca y modelo)", widget: string }
+                  - { name: categoria, label: Tipo, widget: select, options: ["Lavadora", "Secadora", "Lavavajillas", "Lavasecadora", "Otro"] }
+                  - { name: imagen, label: Foto, widget: image, required: false }
+                  - { name: caracteristicas, label: "Características (una por línea)", widget: list, required: false, field: { name: c, label: Característica, widget: string } }
+                  - { name: precio, label: "Precio (ej. 449 €)", widget: string }
+                  - { name: precio_anterior, label: "Precio anterior tachado (opcional)", widget: string, required: false }
+                  - { name: estado, label: Disponibilidad, widget: select, options: ["Disponible", "Por encargo", "Agotado"], default: "Disponible" }
+                  - { name: nota, label: "Nota (ej. Instalación incluida)", widget: string, required: false }
           - name: pasos
             label: Cómo funciona
             widget: list
