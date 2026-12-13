@@ -48,11 +48,54 @@ layout: base.njk
   </div>
 </section>
 
-{% if site.venta and site.venta.productos.length %}
+{% if site.venta and site.venta.activo %}
 <section id="venta" class="section section--alt">
   <div class="wrap">
     <h2>{{ site.venta.titulo }}</h2>
     <p class="sub">{{ site.venta.subtitulo }}</p>
+    <div class="encargo">
+      <ol class="encargo__pasos">
+        {% for p in site.venta.pasos %}<li>{{ p }}</li>{% endfor %}
+      </ol>
+      <form class="encargo__form" id="form-encargo">
+        <h3>Pide tu electrodoméstico</h3>
+        <label>¿Qué necesitas?
+          <select name="tipo" required>
+            <option value="una lavadora">Lavadora</option><option value="una secadora">Secadora</option><option value="un lavavajillas">Lavavajillas</option><option value="una lavasecadora">Lavasecadora</option>
+          </select>
+        </label>
+        <label>Presupuesto aproximado
+          <select name="presupuesto">
+            <option>Sin preferencia</option><option>Hasta 400 €</option><option>400 – 600 €</option><option>600 – 800 €</option><option>Más de 800 €</option>
+          </select>
+        </label>
+        <label>Marca preferida <span>(opcional)</span>
+          <input name="marca" type="text" placeholder="Ej.: Bosch, Samsung…">
+        </label>
+        <label>Detalles <span>(opcional)</span>
+          <textarea name="detalles" rows="3" placeholder="Capacidad (kg), medidas del hueco, carga frontal o superior, integrable…"></textarea>
+        </label>
+        <label>Municipio
+          <input name="municipio" type="text" placeholder="Ej.: Telde" required>
+        </label>
+        <button class="btn btn--wa btn--block" type="submit">Enviar por WhatsApp</button>
+        <p class="encargo__nota">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+      </form>
+    </div>
+    <script>
+      document.getElementById("form-encargo").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var f = new FormData(this);
+        var t = "Hola, quiero comprar " + f.get("tipo") + ".\n" +
+          "Presupuesto: " + f.get("presupuesto") + "\n" +
+          (f.get("marca") ? "Marca preferida: " + f.get("marca") + "\n" : "") +
+          (f.get("detalles") ? "Detalles: " + f.get("detalles") + "\n" : "") +
+          "Municipio: " + f.get("municipio");
+        window.open("https://wa.me/{{ site.whatsapp }}?text=" + encodeURIComponent(t), "_blank", "noopener");
+      });
+    </script>
+    {% if site.venta.productos.length %}
+    <h3 class="mt">Productos destacados</h3>
     <div class="grid grid--products">
       {% for pr in site.venta.productos %}
       <article class="card product{% if pr.estado == 'Agotado' %} product--off{% endif %}">
@@ -69,11 +112,12 @@ layout: base.njk
       </article>
       {% endfor %}
     </div>
+    {% endif %}
   </div>
 </section>
 {% endif %}
 
-<section class="section section--alt">
+<section class="section">
   <div class="wrap">
     <h2>Cómo funciona</h2>
     <ol class="steps">
