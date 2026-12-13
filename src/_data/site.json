@@ -152,6 +152,7 @@
       "horas": "Solo urgencias (llámanos)"
     }
   ],
+  "pasos_imagen": "/img/como-funciona.webp",
   "pasos": [
     {
       "titulo": "Reserva tu cita",

@@ -145,6 +145,7 @@ layout: base.njk
 <section class="section">
   <div class="wrap">
     <h2>Cómo funciona</h2>
+    {% if site.pasos_imagen %}<img class="banner-img" src="{{ site.pasos_imagen }}" alt="Reparación de lavadora a domicilio" width="1493" height="640" loading="lazy">{% endif %}
     <ol class="steps">
       {% for p in site.pasos %}
       <li><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></li>

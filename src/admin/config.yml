@@ -119,6 +119,7 @@ collections:
                   - { name: precio_anterior, label: "Precio anterior tachado (opcional)", widget: string, required: false }
                   - { name: estado, label: Disponibilidad, widget: select, options: ["Disponible", "Por encargo", "Agotado"], default: "Disponible" }
                   - { name: nota, label: "Nota (ej. Instalación incluida)", widget: string, required: false }
+          - { name: pasos_imagen, label: "Imagen en Cómo funciona (opcional)", widget: image, required: false }
           - name: pasos
             label: Cómo funciona
             widget: list
