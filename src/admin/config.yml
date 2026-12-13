@@ -3,6 +3,7 @@ backend:
   name: github
   repo: cesarmilenario/servispin-web   # se rellena al publicar la web
   branch: main
+  site_domain: servispin-web.netlify.app
 
 locale: es
 media_folder: src/img/subidas
