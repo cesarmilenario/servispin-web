@@ -63,7 +63,7 @@ layout: base.njk
         {% if s.precio %}<p class="price">{{ s.precio }}</p>{% endif %}
         {% if s.reserva and site.calcom %}
         {% if s.pasos_reserva %}<ol class="pasos-mini">{% for p in s.pasos_reserva %}<li>{{ p }}</li>{% endfor %}</ol>{% endif %}
-        <a class="btn btn--sm btn--pay" href="https://cal.com/{{ site.calcom }}/{{ s.reserva }}" target="_blank" rel="noopener">Reservar y pagar {{ s.precio }}</a>
+        <a class="btn btn--sm btn--pay servicio__btn" href="https://cal.com/{{ site.calcom }}/{{ s.reserva }}" target="_blank" rel="noopener" data-cal-namespace="citas" data-cal-link="{{ site.calcom }}/{{ s.reserva }}" data-cal-config='{"layout":"month_view"}'>{% if s.precio %}Reservar y pagar {{ s.precio }}{% else %}Reservar cita{% endif %}</a>
         {% elif s.pago_url %}<a class="btn btn--sm btn--pay" href="{{ s.pago_url }}" target="_blank" rel="noopener">Pagar {{ s.precio }}</a>{% endif %}
       </article>
       {% endfor %}
@@ -179,16 +179,30 @@ layout: base.njk
   <div class="wrap">
     <h2>Reserva tu cita</h2>
     {% if site.calcom %}
-    <p class="sub">Elige servicio, día y hora. Te confirmaremos la cita por email.</p>
-    <div class="booking">
-      <div id="cal-inline" class="booking__cal"></div>
-      <noscript><p class="booking--empty"><a href="https://cal.com/{{ site.calcom }}">Abrir la agenda de citas</a></p></noscript>
+    <p class="sub">Elige el servicio y se abrirá el calendario para escoger día y hora. Te confirmaremos la cita por email.</p>
+    <div class="elegir">
+      {% for s in site.servicios %}{% if s.reserva %}
+      <a class="elegir__item servicio--{{ s.icono }}" href="https://cal.com/{{ site.calcom }}/{{ s.reserva }}" target="_blank" rel="noopener" data-cal-namespace="citas" data-cal-link="{{ site.calcom }}/{{ s.reserva }}" data-cal-config='{"layout":"month_view"}'>
+        <span class="elegir__ico">{{ icono(s.icono) }}</span>
+        <span class="elegir__txt"><strong>{{ s.nombre }}</strong><small>{% if s.icono == "remoto" %}Videollamada{% else %}A domicilio{% endif %}{% if s.precio %} · {{ s.precio }}{% endif %}</small></span>
+        <span class="elegir__go" aria-hidden="true">→</span>
+      </a>
+      {% endif %}{% endfor %}
     </div>
+    <p class="elegir__alt">¿No se abre el calendario? <a href="https://cal.com/{{ site.calcom }}" target="_blank" rel="noopener">Ábrelo en otra pestaña</a>.</p>
     <script>
       (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
       Cal("init", "citas", { origin: "https://cal.com" });
-      Cal.ns.citas("inline", { elementOrSelector: "#cal-inline", calLink: {{ site.calcom | json | safe }}, config: { layout: "month_view" } });
       Cal.ns.citas("ui", { theme: "light", cssVarsPerTheme: { light: { "cal-brand": "#1565c0" } }, hideEventTypeDetails: false, layout: "month_view" });
+      // Si la agenda se ha cargado, se abre en una ventana encima de la web; si no, el enlace abre Cal.com en otra pestaña.
+      (function () {
+        var listo = false, s = document.querySelector('script[src*="embed/embed.js"]');
+        if (s) s.addEventListener("load", function () { listo = true; });
+        document.addEventListener("click", function (e) {
+          var a = e.target.closest && e.target.closest("a[data-cal-link]");
+          if (a && listo) e.preventDefault();
+        }, true);
+      })();
     </script>
     {% else %}
     <div class="booking booking--empty">
