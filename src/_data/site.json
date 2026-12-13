@@ -11,7 +11,11 @@
   "hero": {
     "titulo": "Servicio técnico de electrodomésticos a domicilio en Gran Canaria",
     "subtitulo": "Reparamos e instalamos tu lavadora, secadora o lavavajillas en casa. Reserva tu cita online en un minuto y te confirmamos al momento.",
-    "puntos": ["Servicio a domicilio", "Todos los municipios de Gran Canaria", "Todas las marcas"]
+    "puntos": [
+      "Servicio a domicilio",
+      "Todos los municipios de Gran Canaria",
+      "Todas las marcas"
+    ]
   },
   "servicios": [
     {
@@ -58,23 +62,84 @@
     }
   ],
   "marcas": [
-    "Bosch", "Siemens", "Balay", "AEG", "Electrolux", "Zanussi", "Whirlpool", "Indesit",
-    "Candy", "Hoover", "Beko", "Samsung", "LG", "Teka", "Fagor", "Miele", "Haier", "Hisense", "Smeg", "Otras marcas"
+    "Bosch",
+    "Siemens",
+    "Balay",
+    "AEG",
+    "Electrolux",
+    "Zanussi",
+    "Whirlpool",
+    "Indesit",
+    "Candy",
+    "Hoover",
+    "Beko",
+    "Samsung",
+    "LG",
+    "Teka",
+    "Fagor",
+    "Miele",
+    "Haier",
+    "Hisense",
+    "Smeg",
+    "Otras marcas"
   ],
   "municipios": [
-    "Agaete", "Agüimes", "Artenara", "Arucas", "Firgas", "Gáldar", "Ingenio",
-    "La Aldea de San Nicolás", "Las Palmas de Gran Canaria", "Mogán", "Moya",
-    "San Bartolomé de Tirajana", "Santa Brígida", "Santa Lucía de Tirajana",
-    "Santa María de Guía", "Tejeda", "Telde", "Teror", "Valleseco", "Valsequillo", "Vega de San Mateo"
+    "Agaete",
+    "Agüimes",
+    "Artenara",
+    "Arucas",
+    "Firgas",
+    "Gáldar",
+    "Ingenio",
+    "La Aldea de San Nicolás",
+    "Las Palmas de Gran Canaria",
+    "Mogán",
+    "Moya",
+    "San Bartolomé de Tirajana",
+    "Santa Brígida",
+    "Santa Lucía de Tirajana",
+    "Santa María de Guía",
+    "Tejeda",
+    "Telde",
+    "Teror",
+    "Valleseco",
+    "Valsequillo",
+    "Vega de San Mateo"
   ],
   "horario": [
-    { "dias": "Lunes a viernes", "horas": "10:00 – 20:00" },
-    { "dias": "Sábados", "horas": "10:00 – 14:00" },
-    { "dias": "Domingos", "horas": "Solo urgencias (llámanos)" }
+    {
+      "dias": "Lunes",
+      "horas": "10:00 – 20:00"
+    },
+    {
+      "dias": "Martes a jueves",
+      "horas": "10:00 – 20:30"
+    },
+    {
+      "dias": "Viernes",
+      "horas": "10:00 – 19:00"
+    },
+    {
+      "dias": "Sábados",
+      "horas": "10:00 – 14:00"
+    },
+    {
+      "dias": "Domingos",
+      "horas": "Solo urgencias (llámanos)"
+    }
   ],
   "pasos": [
-    { "titulo": "Reserva tu cita", "texto": "Elige el servicio, el día y la hora que mejor te vengan y cuéntanos qué le pasa a tu equipo." },
-    { "titulo": "Te confirmamos", "texto": "Revisamos tu solicitud y te llega la confirmación por email. Si hace falta, te llamamos." },
-    { "titulo": "Vamos a tu casa", "texto": "El técnico acude a tu domicilio a la hora acordada con todo lo necesario." }
+    {
+      "titulo": "Reserva tu cita",
+      "texto": "Elige el servicio, el día y la hora que mejor te vengan y cuéntanos qué le pasa a tu equipo."
+    },
+    {
+      "titulo": "Te confirmamos",
+      "texto": "Revisamos tu solicitud y te llega la confirmación por email. Si hace falta, te llamamos."
+    },
+    {
+      "titulo": "Vamos a tu casa",
+      "texto": "El técnico acude a tu domicilio a la hora acordada con todo lo necesario."
+    }
   ]
 }
