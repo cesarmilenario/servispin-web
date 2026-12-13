@@ -30,6 +30,11 @@
 - **servispin.net** está comprado en Squarespace (renovación automática). Los DNS los lleva Cloudflare (nameservers `paislee` y `terry.ns.cloudflare.com`).
 - Para cambiar registros DNS (por ejemplo, para un correo @servispin.net), hazlo en Cloudflare → servispin.net → DNS, no en Squarespace.
 
+### 4. Correo info@servispin.net (gratis)
+- **Recibir:** Cloudflare → Email Routing reenvía todo lo que llega a `info@servispin.net` a tu Gmail.
+- **Enviar:** en Gmail → Ajustes → Cuentas e importación → «Enviar mensaje como» está `ServiSpin <info@servispin.net>`, que envía por `smtp.gmail.com` (puerto 587) con una contraseña de aplicación de Google llamada «Correo ServiSpin». Si un día deja de enviar, crea otra en myaccount.google.com/apppasswords y ponla en «editar información».
+- **SPF** (registro TXT en Cloudflare): `v=spf1 include:_spf.mx.cloudflare.net include:_spf.google.com ~all`. No borres los registros MX ni el TXT de DKIM que creó Email Routing.
+
 ## Para ver la web en tu ordenador
 ```bash
 npm install
