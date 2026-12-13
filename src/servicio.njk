@@ -1,0 +1,106 @@
+---
+layout: base.njk
+pagination:
+  data: landing
+  size: 1
+  alias: l
+permalink: "/{{ l.slug }}/"
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ l.title }}"
+  description: "{{ l.description }}"
+---
+{% set waTexto = "Hola, quiero pedir cita para: " + l.h1 %}
+<section class="hero hero--sm">
+  <div class="wrap">
+    <nav class="migas" aria-label="Estás aquí"><a href="/">Inicio</a> › <a href="/#servicios">Servicios</a> › <span>{{ l.corto }}</span></nav>
+    <h1>{{ l.h1 }}</h1>
+    <p class="lead">{{ l.intro }}</p>
+    <div class="hero__btns hero__btns--3">
+      {% if site.calcom %}<a class="btn btn--green" href="https://cal.com/{{ site.calcom }}/{{ l.reserva }}" target="_blank" rel="noopener" data-cal-namespace="citas" data-cal-link="{{ site.calcom }}/{{ l.reserva }}" data-cal-config='{"layout":"month_view"}'>Reservar cita online</a>{% endif %}
+      <a class="btn btn--wa" href="https://wa.me/{{ site.whatsapp }}?text={{ waTexto | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn--outline" href="tel:+34{{ site.telefono }}">Llamar {{ site.telefono }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two">
+    <div>
+      <h2>{{ l.titulo_lista or "Averías que reparamos" }}</h2>
+      <ul class="lista-ok">{% for a in l.averias %}<li>{{ a }}</li>{% endfor %}</ul>
+    </div>
+    <div>
+      <h2>Cómo trabajamos</h2>
+      <ol class="steps steps--col">
+        <li><strong>Pides cita</strong> online, por WhatsApp o por teléfono.</li>
+        <li><strong>Vamos a tu casa</strong> el día acordado y revisamos el equipo.</li>
+        <li><strong>Te damos presupuesto</strong> antes de reparar. Sin sorpresas.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <h2>Todas las marcas</h2>
+    <ul class="marcas">
+      {% for m in site.marcas %}<li{% if loop.last and m | lower == "otras marcas" %} class="marcas__otras"{% endif %}>{{ m }}</li>{% endfor %}
+    </ul>
+    {% if site.marcas_nota %}<p class="marcas__nota">{{ site.marcas_nota }}</p>{% endif %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>En toda Gran Canaria</h2>
+    <p class="sub">Servicio a domicilio en todos los municipios de la isla.</p>
+    <ul class="tags">{% for m in site.municipios %}<li>{{ m }}</li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      {% for f in l.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Otros servicios</h2>
+    <ul class="otros">
+      {% for o in landing %}{% if o.slug != l.slug %}<li><a href="/{{ o.slug }}/">{{ o.h1 | replace(" a domicilio en Gran Canaria", "") }}</a></li>{% endif %}{% endfor %}
+      <li><a href="/#servicios">Ver todos los servicios</a></li>
+    </ul>
+  </div>
+</section>
+
+{% include "cal.njk" %}
+
+<script type="application/ld+json">
+[{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": {{ l.h1 | json | safe }},
+  "description": {{ l.description | json | safe }},
+  "url": "{{ site.url }}/{{ l.slug }}/",
+  "areaServed": { "@type": "AdministrativeArea", "name": "Gran Canaria" },
+  "provider": { "@type": "LocalBusiness", "name": {{ site.nombre | json | safe }}, "url": {{ site.url | json | safe }}, "telephone": "+34{{ site.telefono }}" }
+},{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "{{ site.url }}/" },
+    { "@type": "ListItem", "position": 2, "name": {{ l.corto | json | safe }}, "item": "{{ site.url }}/{{ l.slug }}/" }
+  ]
+},{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for f in l.faq %}
+    { "@type": "Question", "name": {{ f.q | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | json | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}
+  ]
+}]
+</script>

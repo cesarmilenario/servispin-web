@@ -1,7 +1,7 @@
 {
   "nombre": "ServiSpin",
   "url": "https://servispin.net",
-  "titulo_seo": "ServiSpin | Servicio técnico de electrodomésticos a domicilio en Gran Canaria",
+  "titulo_seo": "Reparación de lavadoras, secadoras y lavavajillas a domicilio en Gran Canaria | ServiSpin",
   "descripcion_seo": "Reparación e instalación de lavadoras, secadoras y lavavajillas a domicilio en todos los municipios de Gran Canaria. Reserva tu cita online o escríbenos por WhatsApp.",
   "telefono": "643940970",
   "whatsapp": "34643940970",
@@ -33,7 +33,8 @@
       "descripcion": "No centrifuga, no desagua, hace ruido, pierde agua o no enciende. Localizamos la avería y la reparamos en tu casa.",
       "precio": "",
       "pago_url": "",
-      "reserva": "reparacion-de-lavadora"
+      "reserva": "reparacion-de-lavadora",
+      "pagina": "/reparacion-lavadoras-gran-canaria/"
     },
     {
       "nombre": "Reparación de secadora",
@@ -41,7 +42,8 @@
       "descripcion": "No calienta, no gira o tarda demasiado en secar. Revisamos resistencias, sensores, correas y filtros.",
       "precio": "",
       "pago_url": "",
-      "reserva": "reparacion-de-secadora"
+      "reserva": "reparacion-de-secadora",
+      "pagina": "/reparacion-secadoras-gran-canaria/"
     },
     {
       "nombre": "Reparación de lavavajillas",
@@ -49,7 +51,8 @@
       "descripcion": "No lava bien, no desagua, no calienta o muestra un código de error. Lo dejamos funcionando como el primer día.",
       "precio": "",
       "pago_url": "",
-      "reserva": "reparacion-lavavajillas"
+      "reserva": "reparacion-lavavajillas",
+      "pagina": "/reparacion-lavavajillas-gran-canaria/"
     },
     {
       "nombre": "Instalación de lavadora",
@@ -57,7 +60,8 @@
       "descripcion": "Instalamos y nivelamos tu lavadora nueva, conectamos toma de agua y desagüe y comprobamos que todo funcione.",
       "precio": "",
       "pago_url": "",
-      "reserva": "instalacion-lavadora"
+      "reserva": "instalacion-lavadora",
+      "pagina": "/instalacion-lavadoras-gran-canaria/"
     },
     {
       "nombre": "Diagnóstico",
@@ -233,5 +237,39 @@
     "texto": "En ServiSpin las reparaciones las hace solo su propietario, César. Si alguien te llama en nombre de ServiSpin desde otro número, no es de confianza.",
     "telefono_texto": "El único teléfono autorizado es el",
     "imagen": "/img/aviso-cesar.webp"
-  }
+  },
+  "faq": [
+    {
+      "pregunta": "¿En qué zonas trabajáis?",
+      "respuesta": "En todos los municipios de Gran Canaria. El servicio es siempre a domicilio: no tenemos local, vamos a tu casa."
+    },
+    {
+      "pregunta": "¿Qué electrodomésticos reparáis?",
+      "respuesta": "Lavadoras, secadoras y lavavajillas. También instalamos lavadoras y hacemos mantenimiento preventivo."
+    },
+    {
+      "pregunta": "¿Qué marcas reparáis?",
+      "respuesta": "Todas las marcas habituales: Bosch, Siemens, Balay, AEG, Electrolux, Samsung, LG, Whirlpool, Beko, Candy y muchas más. Somos un servicio técnico independiente, no oficial de ninguna marca."
+    },
+    {
+      "pregunta": "¿Cómo pido cita?",
+      "respuesta": "Puedes reservar online eligiendo servicio, día y hora, escribirnos por WhatsApp o llamarnos. Te confirmamos la cita por email."
+    },
+    {
+      "pregunta": "¿Me dais presupuesto antes de reparar?",
+      "respuesta": "Sí. Primero revisamos el equipo, te explicamos qué le pasa y te damos presupuesto. No reparamos nada sin que lo aceptes."
+    },
+    {
+      "pregunta": "¿Atendéis los domingos?",
+      "respuesta": "Los domingos solo atendemos urgencias. Llámanos y te decimos si podemos ir."
+    },
+    {
+      "pregunta": "¿Qué es la asistencia técnica remota?",
+      "respuesta": "Una videollamada de 20 minutos con un técnico por 20 €, que se pagan al reservar. Muchas averías se resuelven así, sin necesidad de visita."
+    },
+    {
+      "pregunta": "¿Vendéis electrodomésticos?",
+      "respuesta": "Sí, por encargo. Nos dices qué necesitas y tu presupuesto y te enviamos opciones con precio. La entrega e instalación se presupuestan aparte y retiramos tu aparato viejo gratis."
+    }
+  ]
 }

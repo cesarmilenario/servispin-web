@@ -64,6 +64,7 @@ collections:
               - { name: precio, label: "Precio (opcional)", widget: string, required: false }
               - { name: pago_url, label: "Enlace de pago (opcional)", widget: string, required: false, hint: "Si lo rellenas, sale un botón 'Pagar' en este servicio." }
               - { name: reserva, label: "Enlace del servicio en la agenda", widget: string, required: false, hint: "Lo que va después de cal.com/servispin/ (ej.: reparacion-de-lavadora). Con esto, el botón Reservar abre directamente el calendario de este servicio." }
+              - { name: pagina, label: "Página propia del servicio (no tocar)", widget: hidden, required: false }
               - { name: pasos_reserva, label: "Pasos de la reserva (opcional)", widget: list, required: false, field: { name: paso, label: Paso, widget: string } }
               - name: icono
                 label: Icono
@@ -139,3 +140,11 @@ collections:
           - { name: marcas, label: Marcas, widget: list, field: { name: marca, label: Marca, widget: string } }
           - { name: marcas_nota, label: "Aviso bajo las marcas", widget: text, required: false, hint: "Recomendado: deja claro que eres servicio técnico independiente, no oficial." }
           - { name: municipios, label: Municipios, widget: list, field: { name: municipio, label: Municipio, widget: string } }
+          - name: faq
+            label: Preguntas frecuentes
+            widget: list
+            required: false
+            summary: "{{fields.pregunta}}"
+            fields:
+              - { name: pregunta, label: Pregunta, widget: string }
+              - { name: respuesta, label: Respuesta, widget: text }

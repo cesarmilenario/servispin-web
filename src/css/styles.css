@@ -281,3 +281,26 @@ h3 { font-size: 1.1rem; }
 .marcas li.marcas__otras { background: #fff; border: 2px dashed #9cc3ee; color: var(--blue); font-weight: 700; }
 .marcas__nota { margin: 18px 0 0; font-size: .9rem; color: var(--muted); max-width: 60em; }
 @media (max-width: 520px) { .marcas { grid-template-columns: repeat(3, 1fr); gap: 8px; } .marcas li { min-height: 50px; font-size: .9rem; padding: 8px 6px; border-radius: 12px; } }
+
+/* Páginas de servicio (SEO) */
+.hero--sm { padding-top: 40px; padding-bottom: 44px; text-align: center; }
+.hero--sm h1 { font-size: clamp(1.7rem, 4.4vw, 2.7rem); }
+.hero__btns--3 { grid-template-columns: repeat(3, 1fr); max-width: 760px; }
+@media (max-width: 640px) { .hero__btns--3 { grid-template-columns: 1fr; } }
+.migas { font-size: .88rem; color: rgba(255,255,255,.8); margin-bottom: 14px; }
+.migas a { color: #fff; }
+.lista-ok { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.lista-ok li { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+.lista-ok li::before { content: "✓"; color: #2e7d32; font-weight: 800; margin-right: 8px; }
+.steps--col { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; counter-reset: p; }
+.steps--col li { counter-increment: p; background: #e8f1fc; border-radius: 10px; padding: 12px 14px 12px 50px; position: relative; }
+.steps--col li::before { content: counter(p); position: absolute; left: 14px; top: 11px; width: 26px; height: 26px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 800; display: grid; place-items: center; font-size: .9rem; }
+.faq { display: grid; gap: 10px; max-width: 820px; }
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 0 16px; }
+.faq summary { cursor: pointer; font-weight: 700; padding: 14px 0; color: var(--navy); }
+.faq details p { margin: 0 0 14px; }
+.otros { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.otros a { display: inline-block; padding: 10px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; font-weight: 600; background: #fff; }
+.otros a:hover { border-color: var(--blue); }
+.servicio h3 a { color: inherit; text-decoration: none; }
+.servicio h3 a:hover { text-decoration: underline; }

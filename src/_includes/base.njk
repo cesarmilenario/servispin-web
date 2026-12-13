@@ -31,7 +31,11 @@
     "telephone": "+34{{ site.telefono }}",
     "email": {{ site.email | json | safe }},
     {% if site.google_maps %}"sameAs": [{{ site.google_maps | json | safe }}],{% endif %}
-    "areaServed": { "@type": "AdministrativeArea", "name": "Gran Canaria" },
+    "areaServed": [{ "@type": "AdministrativeArea", "name": "Gran Canaria" }{% for m in site.municipios %}, { "@type": "City", "name": {{ m | json | safe }} }{% endfor %}],
+    "knowsAbout": ["Reparación de lavadoras", "Reparación de secadoras", "Reparación de lavavajillas", "Instalación de lavadoras"],
+    "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Servicios", "itemListElement": [{% for sv in site.servicios %}
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": {{ sv.nombre | json | safe }}{% if sv.pagina %}, "url": "{{ site.url }}{{ sv.pagina }}"{% endif %} } }{% if not loop.last %},{% endif %}{% endfor %}
+    ] },
     "address": { "@type": "PostalAddress", "addressRegion": "Las Palmas", "addressCountry": "ES" },
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "10:00", "closes": "20:00" },
@@ -84,6 +88,9 @@
       <div>
         <a href="tel:+34{{ site.telefono }}">{{ site.telefono }}</a><br>
         <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      </div>
+      <div>
+        {% for o in landing %}<a href="/{{ o.slug }}/">{{ o.h1 | replace(" a domicilio en Gran Canaria", "") }}</a><br>{% endfor %}
       </div>
       <div>
         <a href="/aviso-legal/">Aviso legal</a><br>

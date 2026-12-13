@@ -58,7 +58,7 @@ layout: base.njk
       {% for s in site.servicios %}
       <article class="card servicio servicio--{{ s.icono }}">
         <div class="card__ico">{{ icono(s.icono) }}</div>
-        <h3>{{ s.nombre }}</h3>
+        <h3>{% if s.pagina %}<a href="{{ s.pagina }}">{{ s.nombre }}</a>{% else %}{{ s.nombre }}{% endif %}</h3>
         <p>{{ s.descripcion }}</p>
         {% if s.precio %}<p class="price">{{ s.precio }}</p>{% endif %}
         {% if s.reserva and site.calcom %}
@@ -190,20 +190,7 @@ layout: base.njk
       {% endif %}{% endfor %}
     </div>
     <p class="elegir__alt">¿No se abre el calendario? <a href="https://cal.com/{{ site.calcom }}" target="_blank" rel="noopener">Ábrelo en otra pestaña</a>.</p>
-    <script>
-      (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-      Cal("init", "citas", { origin: "https://cal.com" });
-      Cal.ns.citas("ui", { theme: "light", cssVarsPerTheme: { light: { "cal-brand": "#1565c0" } }, hideEventTypeDetails: false, layout: "month_view" });
-      // Si la agenda se ha cargado, se abre en una ventana encima de la web; si no, el enlace abre Cal.com en otra pestaña.
-      (function () {
-        var listo = false, s = document.querySelector('script[src*="embed/embed.js"]');
-        if (s) s.addEventListener("load", function () { listo = true; });
-        document.addEventListener("click", function (e) {
-          var a = e.target.closest && e.target.closest("a[data-cal-link]");
-          if (a && listo) e.preventDefault();
-        }, true);
-      })();
-    </script>
+    {% include "cal.njk" %}
     {% else %}
     <div class="booking booking--empty">
       <p>Pide tu cita por WhatsApp o por teléfono. Indícanos el servicio, la marca del equipo, qué le pasa y tu dirección.</p>
@@ -247,6 +234,26 @@ layout: base.njk
     {% if site.marcas_nota %}<p class="marcas__nota">{{ site.marcas_nota }}</p>{% endif %}
   </div>
 </section>
+{% endif %}
+
+{% if site.faq.length %}
+<section id="preguntas" class="section section--alt">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      {% for f in site.faq %}<details><summary>{{ f.pregunta }}</summary><p>{{ f.respuesta }}</p></details>{% endfor %}
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for f in site.faq %}
+    { "@type": "Question", "name": {{ f.pregunta | json | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.respuesta | json | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}
+  ]
+}
+</script>
 {% endif %}
 
 <section id="contacto" class="section">

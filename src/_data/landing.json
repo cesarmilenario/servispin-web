@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "reparacion-lavadoras-gran-canaria",
+    "icono": "lavadora",
+    "reserva": "reparacion-de-lavadora",
+    "corto": "Lavadoras",
+    "title": "Reparación de lavadoras a domicilio en Gran Canaria | ServiSpin",
+    "description": "Técnico de lavadoras a domicilio en toda Gran Canaria. ¿No centrifuga, no desagua o pierde agua? Diagnosticamos y reparamos en tu casa. Todas las marcas. Pide cita online.",
+    "h1": "Reparación de lavadoras a domicilio en Gran Canaria",
+    "intro": "¿Tu lavadora no centrifuga, no desagua o hace un ruido extraño? Vamos a tu casa, localizamos la avería y te damos presupuesto antes de reparar. Trabajamos en todos los municipios de Gran Canaria y con todas las marcas.",
+    "averias": [
+      "No centrifuga o centrifuga mal",
+      "No desagua o se queda con agua dentro",
+      "Pierde agua por debajo o por la puerta",
+      "Hace mucho ruido o vibra al centrifugar",
+      "No enciende o se para a mitad de programa",
+      "La puerta no abre o no cierra",
+      "Muestra un código de error",
+      "No calienta el agua"
+    ],
+    "faq": [
+      {
+        "q": "¿Merece la pena reparar mi lavadora?",
+        "a": "Depende de la avería y de los años que tenga. Primero la revisamos y te damos presupuesto. Si no compensa repararla, te lo decimos con sinceridad y, si quieres, te conseguimos una lavadora nueva."
+      },
+      {
+        "q": "¿Reparáis la lavadora en mi casa?",
+        "a": "Sí. El servicio es siempre a domicilio: el técnico va a tu casa con las herramientas necesarias y, siempre que es posible, la repara allí mismo."
+      },
+      {
+        "q": "¿Mi lavadora muestra un código de error, qué hago?",
+        "a": "Apunta el código y la marca y modelo de la lavadora, y cuéntanoslo al pedir cita o por WhatsApp. Así llegamos con una idea clara de la avería."
+      }
+    ]
+  },
+  {
+    "slug": "reparacion-secadoras-gran-canaria",
+    "icono": "secadora",
+    "reserva": "reparacion-de-secadora",
+    "corto": "Secadoras",
+    "title": "Reparación de secadoras a domicilio en Gran Canaria | ServiSpin",
+    "description": "Reparamos secadoras de condensación, bomba de calor y evacuación a domicilio en toda Gran Canaria. ¿No calienta, no gira o tarda en secar? Pide cita online o por WhatsApp.",
+    "h1": "Reparación de secadoras a domicilio en Gran Canaria",
+    "intro": "¿Tu secadora no calienta, no gira o tarda demasiado en secar? Reparamos secadoras de condensación, de bomba de calor y de evacuación, de todas las marcas, en tu propia casa y en cualquier municipio de Gran Canaria.",
+    "averias": [
+      "No calienta o no seca bien la ropa",
+      "El tambor no gira",
+      "Tarda mucho más de lo normal en secar",
+      "Hace ruido al funcionar",
+      "No enciende",
+      "Avisa de depósito lleno o filtro sucio aunque estén limpios",
+      "Se para antes de terminar el programa",
+      "Muestra un código de error"
+    ],
+    "faq": [
+      {
+        "q": "¿Por qué mi secadora tarda tanto en secar?",
+        "a": "Lo más habitual es que los filtros o el condensador estén obstruidos. Si después de limpiarlos sigue igual, puede ser un sensor, la resistencia o la bomba de calor, y conviene revisarla."
+      },
+      {
+        "q": "¿Reparáis secadoras con bomba de calor?",
+        "a": "Sí, reparamos secadoras de bomba de calor, de condensación y de evacuación."
+      },
+      {
+        "q": "¿Venís a casa?",
+        "a": "Sí, el servicio es a domicilio en todos los municipios de Gran Canaria."
+      }
+    ]
+  },
+  {
+    "slug": "reparacion-lavavajillas-gran-canaria",
+    "icono": "lavavajillas",
+    "reserva": "reparacion-lavavajillas",
+    "corto": "Lavavajillas",
+    "title": "Reparación de lavavajillas a domicilio en Gran Canaria | ServiSpin",
+    "description": "Técnico de lavavajillas a domicilio en Gran Canaria. ¿No lava bien, no desagua o no calienta? Reparamos todas las marcas en tu casa. Pide cita online o por WhatsApp.",
+    "h1": "Reparación de lavavajillas a domicilio en Gran Canaria",
+    "intro": "¿Tu lavavajillas deja la vajilla sucia, no desagua o muestra un código de error? Vamos a tu casa, revisamos el equipo y te damos presupuesto antes de reparar. Todas las marcas y todos los municipios de Gran Canaria.",
+    "averias": [
+      "No lava bien o deja restos",
+      "No desagua o queda agua en el fondo",
+      "No calienta el agua",
+      "Pierde agua",
+      "No coge agua",
+      "No seca la vajilla",
+      "No enciende",
+      "Muestra un código de error"
+    ],
+    "faq": [
+      {
+        "q": "¿Por qué mi lavavajillas no desagua?",
+        "a": "Suele deberse a un filtro obstruido, a la manguera de desagüe doblada o a la bomba de desagüe. Si el filtro está limpio y sigue sin desaguar, es momento de revisarlo."
+      },
+      {
+        "q": "¿Reparáis lavavajillas integrables?",
+        "a": "Sí, reparamos lavavajillas de libre instalación e integrables, de todas las marcas."
+      },
+      {
+        "q": "¿Cómo pido cita?",
+        "a": "Puedes reservar online eligiendo día y hora, escribirnos por WhatsApp o llamarnos. Te confirmamos la cita por email."
+      }
+    ]
+  },
+  {
+    "slug": "instalacion-lavadoras-gran-canaria",
+    "icono": "instalacion",
+    "reserva": "instalacion-lavadora",
+    "corto": "Instalación",
+    "title": "Instalación de lavadoras a domicilio en Gran Canaria | ServiSpin",
+    "description": "Instalamos tu lavadora nueva a domicilio en toda Gran Canaria: conexión de agua y desagüe, nivelado y prueba de funcionamiento. Pide cita online o por WhatsApp.",
+    "h1": "Instalación de lavadoras a domicilio en Gran Canaria",
+    "intro": "¿Has comprado una lavadora nueva? Te la instalamos para que funcione bien desde el primer lavado: la conectamos a la toma de agua y al desagüe, la nivelamos y comprobamos que todo funciona.",
+    "averias": [
+      "Quitamos los tornillos de transporte",
+      "Conexión a la toma de agua",
+      "Conexión al desagüe",
+      "Nivelado para evitar ruidos y vibraciones",
+      "Prueba de funcionamiento",
+      "Te explicamos el uso básico"
+    ],
+    "titulo_lista": "Qué incluye la instalación",
+    "faq": [
+      {
+        "q": "¿Por qué hay que quitar los tornillos de transporte?",
+        "a": "Sujetan el tambor durante el transporte. Si se usa la lavadora con ellos puestos, vibra muchísimo y puede estropearse."
+      },
+      {
+        "q": "¿Instaláis lavadoras compradas en otra tienda?",
+        "a": "Sí, instalamos tu lavadora aunque la hayas comprado en otro sitio."
+      },
+      {
+        "q": "¿También vendéis lavadoras?",
+        "a": "Sí. Dinos qué necesitas y tu presupuesto y te enviamos opciones de varias marcas con precio."
+      }
+    ]
+  }
+]
