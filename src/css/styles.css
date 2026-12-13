@@ -223,4 +223,4 @@ h3 { font-size: 1.1rem; }
 .servicio--diagnostico   { --c: #0097a7; --t: #e0f6f8; }
 .servicio--mantenimiento { --c: #2e7d32; --t: #e7f4e8; }
 .servicio--remoto        { --c: #7b1fa2; --t: #f4e8f8; }
-.servicio .btn--pay { background: var(--c); }
+.servicio .btn--pay { background: var(--c); border-color: var(--c); }
