@@ -150,7 +150,16 @@
       "texto": "El técnico acude a tu domicilio a la hora acordada con todo lo necesario."
     }
   ],
-  "destacados": [],
+  "destacados": [
+    {
+      "cifra": "+10",
+      "texto": "años de experiencia"
+    },
+    {
+      "cifra": "4,7 ★",
+      "texto": "en Google"
+    }
+  ],
   "garantia": "",
   "google_nota": "4,7",
   "google_opiniones": "82",
