@@ -64,6 +64,8 @@ collections:
               - { name: cifra, label: "Cifra (ej. 10)", widget: string }
               - { name: texto, label: "Texto (ej. años de experiencia)", widget: string }
           - { name: garantia, label: "Garantía (opcional)", widget: string, required: false, hint: "Ej.: 3 meses de garantía en todas las reparaciones" }
+          - { name: google_nota, label: "Nota media en Google (ej. 4,7)", widget: string, required: false }
+          - { name: google_opiniones, label: "Número de opiniones en Google", widget: string, required: false }
           - name: testimonios
             label: Opiniones de clientes
             widget: list
@@ -73,6 +75,7 @@ collections:
               - { name: texto, label: Opinión, widget: text }
               - { name: nombre, label: "Nombre o iniciales", widget: string }
               - { name: lugar, label: "Municipio (opcional)", widget: string, required: false }
+              - { name: estrellas, label: "Estrellas (1 a 5)", widget: number, min: 1, max: 5, required: false }
           - name: pasos
             label: Cómo funciona
             widget: list

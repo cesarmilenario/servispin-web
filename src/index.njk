@@ -63,12 +63,13 @@ layout: base.njk
 <section id="opiniones" class="section">
   <div class="wrap">
     <h2>Lo que dicen nuestros clientes</h2>
-    {% if site.google_maps %}<p class="sub"><a href="{{ site.google_maps }}" target="_blank" rel="noopener">Ver todas las opiniones en Google →</a></p>{% endif %}
+    <p class="sub">{% if site.google_nota %}<span class="rating"><strong>{{ site.google_nota }}</strong> <span class="stars">★★★★★</span> en Google{% if site.google_opiniones %} · {{ site.google_opiniones }} opiniones{% endif %}</span> {% endif %}{% if site.google_maps %}<a href="{{ site.google_maps }}" target="_blank" rel="noopener">Ver todas →</a>{% endif %}</p>
     <div class="grid">
       {% for t in site.testimonios %}
       <figure class="card quote">
+        {% if t.estrellas %}<div class="stars" aria-label="{{ t.estrellas }} de 5 estrellas">{% for n in range(0, t.estrellas) %}★{% endfor %}</div>{% endif %}
         <blockquote>“{{ t.texto }}”</blockquote>
-        <figcaption>{{ t.nombre }}{% if t.lugar %} · {{ t.lugar }}{% endif %}</figcaption>
+        <figcaption>{{ t.nombre }}{% if t.lugar %} · {{ t.lugar }}{% endif %} · Opinión en Google</figcaption>
       </figure>
       {% endfor %}
     </div>

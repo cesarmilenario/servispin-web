@@ -126,3 +126,7 @@ h3 { font-size: 1.1rem; }
 .quote { margin: 0; }
 .quote blockquote { margin: 0 0 12px; color: var(--ink); font-size: 1rem; }
 .quote figcaption { color: var(--muted); font-weight: 600; font-size: .92rem; }
+.stars { color: #f5a623; letter-spacing: 2px; margin-bottom: 8px; font-size: 1.05rem; }
+.rating { margin-right: 10px; color: var(--navy); }
+.rating strong { font-size: 1.3rem; }
+.rating .stars { display: inline; margin: 0 4px; }

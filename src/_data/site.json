@@ -152,5 +152,32 @@
   ],
   "destacados": [],
   "garantia": "",
-  "testimonios": []
+  "google_nota": "4,7",
+  "google_opiniones": "82",
+  "testimonios": [
+    {
+      "texto": "César es un gran profesional, le contacté y al siguiente día ya vino a mirar la lavadora. Consiguió las piezas en tiempo récord y me resolvió el problema. Los precios son razonables, así que no te llevas ningún disgusto. Es honesto con la información que te da sobre el arreglo. Lo recomiendo.",
+      "nombre": "Estefania R.",
+      "lugar": "",
+      "estrellas": 5
+    },
+    {
+      "texto": "Totalmente recomendable. Muy rápido, eficaz. Lo llamé por la tarde por un problema con la lavadora y fue al día siguiente por la mañana solucionando la avería al momento. Muchas gracias.",
+      "nombre": "Johanna R.",
+      "lugar": "",
+      "estrellas": 5
+    },
+    {
+      "texto": "Un técnico profesional, puntual y pendiente de adaptarse al horario del cliente. Muy recomendable. Sustituyó la goma de una lavadora LG en poco tiempo.",
+      "nombre": "Rubén G.",
+      "lugar": "",
+      "estrellas": 5
+    },
+    {
+      "texto": "Muy recomendable, buen profesional, serio y limpio, responde rápido.",
+      "nombre": "Diego C.",
+      "lugar": "",
+      "estrellas": 5
+    }
+  ]
 }
