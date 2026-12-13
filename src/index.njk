@@ -54,9 +54,12 @@ layout: base.njk
     <h2>{{ site.venta.titulo }}</h2>
     <p class="sub">{{ site.venta.subtitulo }}</p>
     <div class="encargo">
-      <ol class="encargo__pasos">
-        {% for p in site.venta.pasos %}<li>{{ p }}</li>{% endfor %}
-      </ol>
+      <div class="encargo__info">
+        <ol class="encargo__pasos">
+          {% for p in site.venta.pasos %}<li>{{ p }}</li>{% endfor %}
+        </ol>
+        {% if site.venta.imagen %}<img class="encargo__img" src="{{ site.venta.imagen }}" alt="Electrodomésticos nuevos con {{ site.nombre }}" width="1000" height="729" loading="lazy">{% endif %}
+      </div>
       <form class="encargo__form" id="form-encargo">
         <h3>Pide tu electrodoméstico</h3>
         <label>¿Qué necesitas?
@@ -69,16 +72,16 @@ layout: base.njk
             <option>Sin preferencia</option><option>Hasta 400 €</option><option>400 – 600 €</option><option>600 – 800 €</option><option>Más de 800 €</option>
           </select>
         </label>
-        <label>Marca preferida <span>(opcional)</span>
+        <label><span>Marca preferida <span class="opt">(opcional)</span></span>
           <input name="marca" type="text" placeholder="Ej.: Bosch, Samsung…">
         </label>
-        <label>Detalles <span>(opcional)</span>
+        <label><span>Detalles <span class="opt">(opcional)</span></span>
           <textarea name="detalles" rows="3" placeholder="Capacidad (kg), medidas del hueco, carga frontal o superior, integrable…"></textarea>
         </label>
         <label>Municipio
           <input name="municipio" type="text" placeholder="Ej.: Telde" required>
         </label>
-        <label class="check"><input type="checkbox" name="instalacion" value="si"> Quiero también entrega e instalación <span>(coste aparte)</span> y retirada del viejo <span>(gratis)</span></label>
+        <label class="check"><input type="checkbox" name="instalacion" value="si"><span class="check__txt">Quiero también entrega e instalación <em>(coste aparte)</em> y retirada del viejo <em>(gratis)</em></span></label>
         <button class="btn btn--wa btn--block" type="submit">Enviar por WhatsApp</button>
         <p class="encargo__nota">Se abrirá WhatsApp con tu mensaje listo para enviar. <a href="/condiciones-de-venta/">Condiciones de venta</a></p>
       </form>

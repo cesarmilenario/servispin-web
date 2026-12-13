@@ -93,6 +93,7 @@ collections:
               - { name: titulo, label: Título de la sección, widget: string }
               - { name: subtitulo, label: Texto bajo el título, widget: text }
               - { name: pasos, label: "Pasos (cómo funciona la compra)", widget: list, field: { name: paso, label: Paso, widget: string } }
+              - { name: imagen, label: "Imagen bajo los pasos (opcional)", widget: image, required: false }
               - name: productos
                 label: "Productos destacados (opcional)"
                 widget: list
