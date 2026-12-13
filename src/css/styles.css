@@ -271,3 +271,13 @@ h3 { font-size: 1.1rem; }
 
 /* Pasos 1, 2, 3 con fondo azul claro */
 .steps li, .encargo__pasos li { background: linear-gradient(165deg, #e3f0fd 0%, #eef6fe 100%); border-color: #c4ddf6; border-top: 4px solid var(--blue); }
+
+/* Marcas */
+.marcas { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.marcas li { display: grid; place-items: center; min-height: 64px; padding: 10px 12px; text-align: center; border-radius: 14px;
+  background: linear-gradient(165deg, #e3f0fd 0%, #f4f9ff 100%); border: 1px solid #c4ddf6; color: var(--navy);
+  font-weight: 800; font-size: 1.08rem; letter-spacing: .02em; transition: transform .15s, box-shadow .15s; }
+.marcas li:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(21,101,192,.12); }
+.marcas li.marcas__otras { background: #fff; border: 2px dashed #9cc3ee; color: var(--blue); font-weight: 700; }
+.marcas__nota { margin: 18px 0 0; font-size: .9rem; color: var(--muted); max-width: 60em; }
+@media (max-width: 520px) { .marcas { grid-template-columns: repeat(3, 1fr); gap: 8px; } .marcas li { min-height: 50px; font-size: .9rem; padding: 8px 6px; border-radius: 12px; } }

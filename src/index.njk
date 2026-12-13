@@ -232,13 +232,22 @@ layout: base.njk
         <tr><th scope="row">{{ h.dias }}</th><td>{{ h.horas }}</td></tr>
         {% endfor %}
       </table>
-      <h2 class="mt">Marcas</h2>
-      <ul class="tags tags--brands">
-        {% for m in site.marcas %}<li>{{ m }}</li>{% endfor %}
-      </ul>
     </div>
   </div>
 </section>
+
+{% if site.marcas.length %}
+<section id="marcas" class="section">
+  <div class="wrap">
+    <h2>Marcas que reparamos</h2>
+    <p class="sub">Trabajamos con las marcas más habituales en Europa y con muchas otras.</p>
+    <ul class="marcas">
+      {% for m in site.marcas %}<li{% if loop.last and m | lower == "otras marcas" %} class="marcas__otras"{% endif %}>{{ m }}</li>{% endfor %}
+    </ul>
+    {% if site.marcas_nota %}<p class="marcas__nota">{{ site.marcas_nota }}</p>{% endif %}
+  </div>
+</section>
+{% endif %}
 
 <section id="contacto" class="section">
   <div class="wrap">

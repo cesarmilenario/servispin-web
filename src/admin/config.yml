@@ -137,4 +137,5 @@ collections:
               - { name: dias, label: Días, widget: string }
               - { name: horas, label: Horas, widget: string }
           - { name: marcas, label: Marcas, widget: list, field: { name: marca, label: Marca, widget: string } }
+          - { name: marcas_nota, label: "Aviso bajo las marcas", widget: text, required: false, hint: "Recomendado: deja claro que eres servicio técnico independiente, no oficial." }
           - { name: municipios, label: Municipios, widget: list, field: { name: municipio, label: Municipio, widget: string } }
