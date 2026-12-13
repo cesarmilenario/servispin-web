@@ -53,6 +53,25 @@ collections:
                   - { label: Lupa, value: diagnostico }
                   - { label: Escudo, value: mantenimiento }
                   - { label: Pantalla, value: remoto }
+          - name: destacados
+            label: "Datos destacados (portada)"
+            hint: "Por ejemplo: 10 años de experiencia, +200 clientes. Solo datos reales."
+            widget: list
+            required: false
+            summary: "{{fields.cifra}} {{fields.texto}}"
+            fields:
+              - { name: cifra, label: "Cifra (ej. 10)", widget: string }
+              - { name: texto, label: "Texto (ej. años de experiencia)", widget: string }
+          - { name: garantia, label: "Garantía (opcional)", widget: string, required: false, hint: "Ej.: 3 meses de garantía en todas las reparaciones" }
+          - name: testimonios
+            label: Opiniones de clientes
+            widget: list
+            required: false
+            summary: "{{fields.nombre}}"
+            fields:
+              - { name: texto, label: Opinión, widget: text }
+              - { name: nombre, label: "Nombre o iniciales", widget: string }
+              - { name: lugar, label: "Municipio (opcional)", widget: string, required: false }
           - name: pasos
             label: Cómo funciona
             widget: list

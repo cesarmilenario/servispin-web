@@ -17,6 +17,12 @@ layout: base.njk
       <ul class="checks">
         {% for p in site.hero.puntos %}<li>{{ p }}</li>{% endfor %}
       </ul>
+      {% if site.destacados.length or site.garantia %}
+      <ul class="stats">
+        {% for d in site.destacados %}<li><strong>{{ d.cifra }}</strong> {{ d.texto }}</li>{% endfor %}
+        {% if site.garantia %}<li class="stats__g">{{ site.garantia }}</li>{% endif %}
+      </ul>
+      {% endif %}
     </div>
     <div class="hero__logo">
       <img src="/img/logo-full.webp" alt="Logotipo de {{ site.nombre }}" width="400" height="276" fetchpriority="high">
@@ -52,6 +58,22 @@ layout: base.njk
     </ol>
   </div>
 </section>
+
+{% if site.testimonios.length %}
+<section id="opiniones" class="section">
+  <div class="wrap">
+    <h2>Lo que dicen nuestros clientes</h2>
+    <div class="grid">
+      {% for t in site.testimonios %}
+      <figure class="card quote">
+        <blockquote>“{{ t.texto }}”</blockquote>
+        <figcaption>{{ t.nombre }}{% if t.lugar %} · {{ t.lugar }}{% endif %}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
 
 <section id="reservar" class="section">
   <div class="wrap">
