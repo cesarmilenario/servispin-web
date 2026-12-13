@@ -25,7 +25,7 @@ collections:
           - { name: whatsapp, label: "WhatsApp (con 34 delante, sin espacios ni +)", widget: string }
           - { name: email, label: Email, widget: string }
           - { name: zona, label: Zona, widget: string }
-          - { name: reserva_url, label: "Enlace de la agenda de citas (Cal.com)", widget: string, required: false, hint: "Si lo dejas vacío, la web muestra botones de WhatsApp y teléfono para pedir cita." }
+          - { name: calcom, label: "Usuario de la agenda Cal.com", widget: string, required: false, hint: "Lo que va después de cal.com/ (por ejemplo: servispin). Si lo dejas vacío, la web muestra botones de WhatsApp y teléfono para pedir cita." }
           - name: hero
             label: Portada
             widget: object
@@ -41,6 +41,7 @@ collections:
               - { name: nombre, label: Nombre, widget: string }
               - { name: descripcion, label: Descripción, widget: text }
               - { name: precio, label: "Precio (opcional)", widget: string, required: false }
+              - { name: pago_url, label: "Enlace de pago (opcional)", widget: string, required: false, hint: "Si lo rellenas, sale un botón 'Pagar' en este servicio." }
               - name: icono
                 label: Icono
                 widget: select

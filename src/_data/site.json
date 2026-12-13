@@ -7,7 +7,7 @@
   "whatsapp": "34643940970",
   "email": "cesarmilenario@gmail.com",
   "zona": "Gran Canaria",
-  "reserva_url": "",
+  "calcom": "servispin",
   "hero": {
     "titulo": "Servicio técnico de electrodomésticos a domicilio en Gran Canaria",
     "subtitulo": "Reparamos e instalamos tu lavadora, secadora o lavavajillas en casa. Reserva tu cita online en un minuto y te confirmamos al momento.",
@@ -22,43 +22,50 @@
       "nombre": "Reparación de lavadora",
       "icono": "lavadora",
       "descripcion": "No centrifuga, no desagua, hace ruido, pierde agua o no enciende. Localizamos la avería y la reparamos en tu casa.",
-      "precio": ""
+      "precio": "",
+      "pago_url": ""
     },
     {
       "nombre": "Reparación de secadora",
       "icono": "secadora",
       "descripcion": "No calienta, no gira o tarda demasiado en secar. Revisamos resistencias, sensores, correas y filtros.",
-      "precio": ""
+      "precio": "",
+      "pago_url": ""
     },
     {
       "nombre": "Reparación de lavavajillas",
       "icono": "lavavajillas",
       "descripcion": "No lava bien, no desagua, no calienta o muestra un código de error. Lo dejamos funcionando como el primer día.",
-      "precio": ""
+      "precio": "",
+      "pago_url": ""
     },
     {
       "nombre": "Instalación de lavadora",
       "icono": "instalacion",
       "descripcion": "Instalamos y nivelamos tu lavadora nueva, conectamos toma de agua y desagüe y comprobamos que todo funcione.",
-      "precio": ""
+      "precio": "",
+      "pago_url": ""
     },
     {
       "nombre": "Diagnóstico",
       "icono": "diagnostico",
       "descripcion": "Revisamos tu electrodoméstico, te explicamos qué le pasa y te damos presupuesto antes de reparar.",
-      "precio": ""
+      "precio": "",
+      "pago_url": ""
     },
     {
       "nombre": "Mantenimiento preventivo",
       "icono": "mantenimiento",
       "descripcion": "Limpieza y revisión de filtros, gomas y conexiones para alargar la vida de tu equipo y evitar averías.",
-      "precio": ""
+      "precio": "",
+      "pago_url": ""
     },
     {
       "nombre": "Asistencia técnica remota",
       "icono": "remoto",
       "descripcion": "Videollamada de 20 minutos con un técnico. Muchas averías se resuelven sin necesidad de visita.",
-      "precio": "20 €"
+      "precio": "20 €",
+      "pago_url": ""
     }
   ],
   "marcas": [

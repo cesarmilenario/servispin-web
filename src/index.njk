@@ -35,6 +35,7 @@ layout: base.njk
         <h3>{{ s.nombre }}</h3>
         <p>{{ s.descripcion }}</p>
         {% if s.precio %}<p class="price">{{ s.precio }}</p>{% endif %}
+        {% if s.pago_url %}<a class="btn btn--sm btn--pay" href="{{ s.pago_url }}" target="_blank" rel="noopener">Pagar {{ s.precio }}</a>{% endif %}
       </article>
       {% endfor %}
     </div>
@@ -55,11 +56,18 @@ layout: base.njk
 <section id="reservar" class="section">
   <div class="wrap">
     <h2>Reserva tu cita</h2>
-    {% if site.reserva_url %}
+    {% if site.calcom %}
     <p class="sub">Elige servicio, día y hora. Te confirmaremos la cita por email.</p>
     <div class="booking">
-      <iframe src="{{ site.reserva_url }}" title="Reservar cita con {{ site.nombre }}" loading="lazy"></iframe>
+      <div id="cal-inline" class="booking__cal"></div>
+      <noscript><p class="booking--empty"><a href="https://cal.com/{{ site.calcom }}">Abrir la agenda de citas</a></p></noscript>
     </div>
+    <script>
+      (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+      Cal("init", "citas", { origin: "https://cal.com" });
+      Cal.ns.citas("inline", { elementOrSelector: "#cal-inline", calLink: {{ site.calcom | json | safe }}, config: { layout: "month_view" } });
+      Cal.ns.citas("ui", { theme: "light", cssVarsPerTheme: { light: { "cal-brand": "#1565c0" } }, hideEventTypeDetails: false, layout: "month_view" });
+    </script>
     {% else %}
     <div class="booking booking--empty">
       <p>Pide tu cita por WhatsApp o por teléfono. Indícanos el servicio, la marca del equipo, qué le pasa y tu dirección.</p>
