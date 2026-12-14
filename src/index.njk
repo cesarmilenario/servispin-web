@@ -236,6 +236,40 @@ layout: base.njk
 </section>
 {% endif %}
 
+{% set yt = site.youtube %}
+{% if yt and yt.activo and yt.lista %}
+<section id="videos" class="section section--alt">
+  <div class="wrap">
+    <h2>Nuestros vídeos</h2>
+    <p class="sub">{{ yt.texto }}</p>
+    <div class="yt" data-lista="{{ yt.lista }}">
+      <button class="yt__play" type="button" aria-label="Ver la serie «{{ yt.titulo }}» en YouTube">
+        <span class="yt__etq">{{ yt.etiqueta }}</span>
+        <strong class="yt__tit">{{ yt.titulo }}</strong>
+        <span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7A8.5 8.5 0 0 0 60.5 1.7C55.2.3 34 .3 34 .3S12.8.3 7.5 1.7a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
+        <span class="yt__nota">Pulsa para ver el vídeo</span>
+      </button>
+    </div>
+    <p class="yt__links">
+      <a href="https://www.youtube.com/playlist?list={{ yt.lista }}" target="_blank" rel="noopener">Ver la serie en YouTube</a>
+      {% if yt.canal %} · <a href="{{ yt.canal }}?sub_confirmation=1" target="_blank" rel="noopener">Suscríbete al canal</a>{% endif %}
+    </p>
+  </div>
+</section>
+<script>
+  document.querySelectorAll(".yt").forEach(function (c) {
+    c.querySelector(".yt__play").addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/videoseries?list=" + encodeURIComponent(c.dataset.lista) + "&autoplay=1&rel=0";
+      f.title = "Vídeos de YouTube";
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      c.innerHTML = ""; c.appendChild(f);
+    });
+  });
+</script>
+{% endif %}
+
 {% if site.faq.length %}
 <section id="preguntas" class="section section--alt">
   <div class="wrap">

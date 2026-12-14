@@ -271,5 +271,13 @@
       "pregunta": "¿Vendéis electrodomésticos?",
       "respuesta": "Sí, por encargo. Nos dices qué necesitas y tu presupuesto y te enviamos opciones con precio. La entrega e instalación se presupuestan aparte y retiramos tu aparato viejo gratis."
     }
-  ]
+  ],
+  "youtube": {
+    "activo": true,
+    "etiqueta": "Serie documental · 5 episodios",
+    "titulo": "La historia de la lavadora",
+    "texto": "En nuestro canal de YouTube contamos cómo nació la lavadora, quién la inventó y cómo ha llegado a las máquinas inteligentes de hoy. Ideal para verla en familia.",
+    "lista": "PLM5w-VQyIkiQ",
+    "canal": ""
+  }
 }
