@@ -154,8 +154,15 @@ collections:
             required: false
             fields:
               - { name: activo, label: "Mostrar en la web", widget: boolean, default: true }
-              - { name: etiqueta, label: "Etiqueta pequeña", widget: string, required: false }
-              - { name: titulo, label: Título, widget: string }
               - { name: texto, label: Texto, widget: text }
-              - { name: lista, label: "Código de la lista", widget: string, hint: "Lo que va después de list= en el enlace de la lista de YouTube (sin &si=...)." }
+              - { name: nota, label: "Aviso pequeño (opcional)", widget: string, required: false }
               - { name: canal, label: "Enlace del canal (opcional)", widget: string, required: false, hint: "Ej.: https://www.youtube.com/@tucanal" }
+              - name: series
+                label: Series o vídeos
+                widget: list
+                summary: "{{fields.titulo}}"
+                fields:
+                  - { name: etiqueta, label: "Etiqueta pequeña", widget: string, required: false }
+                  - { name: titulo, label: Título, widget: string }
+                  - { name: lista, label: "Código de la lista", widget: string, required: false, hint: "Lo que va después de list= en el enlace de la lista (sin &si=...)." }
+                  - { name: video, label: "O código de un solo vídeo", widget: string, required: false, hint: "Si no hay lista: lo que va después de watch?v= o de youtu.be/ (sin ?si=...)." }

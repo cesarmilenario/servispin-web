@@ -274,10 +274,22 @@
   ],
   "youtube": {
     "activo": true,
-    "etiqueta": "Serie documental · 5 episodios",
-    "titulo": "La historia de la lavadora",
-    "texto": "En nuestro canal de YouTube contamos cómo nació la lavadora, quién la inventó y cómo ha llegado a las máquinas inteligentes de hoy. Ideal para verla en familia.",
-    "lista": "PLM5w-VQyIkiQ",
-    "canal": "https://www.youtube.com/@cesaraugustorepara"
+    "texto": "En nuestro canal de YouTube contamos la historia de los electrodomésticos que usamos cada día: quién los inventó y cómo han llegado hasta hoy. Ideales para ver en familia.",
+    "nota": "Son vídeos de divulgación. En ServiSpin reparamos lavadoras, secadoras y lavavajillas.",
+    "canal": "https://www.youtube.com/@cesaraugustorepara",
+    "series": [
+      {
+        "etiqueta": "Serie documental · 5 episodios",
+        "titulo": "La historia de la lavadora",
+        "lista": "PLM5w-VQyIkiQ",
+        "video": ""
+      },
+      {
+        "etiqueta": "Nueva serie documental",
+        "titulo": "La historia de la nevera",
+        "lista": "",
+        "video": ""
+      }
+    ]
   }
 }
