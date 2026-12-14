@@ -127,6 +127,9 @@
     var apple = /iphone|ipad|ipod/i.test(navigator.userAgent) || (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
     var pasosApple = "En Safari pulsa los tres puntos (···) o el botón Compartir (↑), luego «Compartir» si hace falta, y elige «Añadir a pantalla de inicio».";
     window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); aviso = e; caja.hidden = false; });
+    var ua = navigator.userAgent;
+    if (apple && /GSA\/|FBAN|FBAV|Instagram|WhatsApp/i.test(ua)) pasosApple = "Para instalarla, abre servispin.net en Safari (la brújula azul) y allí pulsa Compartir (↑) y «Añadir a pantalla de inicio».";
+    else if (apple && /CriOS/i.test(ua)) pasosApple = "En Chrome pulsa Compartir (↑), arriba junto a la dirección, y elige «Añadir a pantalla de inicio».";
     if (apple) { txt.textContent = pasosApple; btn.hidden = true; caja.hidden = false; }
     btn.addEventListener("click", function () {
       if (aviso) { aviso.prompt(); aviso.userChoice.then(function () { caja.hidden = true; aviso = null; }); }
