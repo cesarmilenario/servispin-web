@@ -247,7 +247,9 @@ layout: base.njk
       {% for se in ytSeries %}
       <div>
         <div class="yt" data-lista="{{ se.lista }}" data-video="{{ se.video }}">
-          <button class="yt__play" type="button" aria-label="Ver «{{ se.titulo }}» en YouTube">
+          {% set portada = se.imagen or (("https://i.ytimg.com/vi/" + se.video + "/hqdefault.jpg") if se.video else "") %}
+          <button class="yt__play{% if portada %} yt__play--img{% endif %}" type="button" aria-label="Ver «{{ se.titulo }}» en YouTube">
+            {% if portada %}<img class="yt__img" src="{{ portada }}" alt="" loading="lazy" width="480" height="360">{% endif %}
             {% if se.etiqueta %}<span class="yt__etq">{{ se.etiqueta }}</span>{% endif %}
             <strong class="yt__tit">{{ se.titulo }}</strong>
             <span class="yt__btn" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7A8.5 8.5 0 0 0 60.5 1.7C55.2.3 34 .3 34 .3S12.8.3 7.5 1.7a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
@@ -266,7 +268,8 @@ layout: base.njk
   document.querySelectorAll(".yt").forEach(function (c) {
     c.querySelector(".yt__play").addEventListener("click", function () {
       var f = document.createElement("iframe"), base = "https://www.youtube-nocookie.com/embed/";
-      f.src = (c.dataset.lista ? base + "videoseries?list=" + encodeURIComponent(c.dataset.lista) + "&" : base + encodeURIComponent(c.dataset.video) + "?") + "autoplay=1&rel=0";
+      var v = c.dataset.video, l = c.dataset.lista;
+      f.src = (v ? base + encodeURIComponent(v) + "?" + (l ? "list=" + encodeURIComponent(l) + "&" : "") : base + "videoseries?list=" + encodeURIComponent(l) + "&") + "autoplay=1&rel=0";
       f.title = "Vídeo de YouTube";
       f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
       f.allowFullscreen = true;

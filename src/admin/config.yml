@@ -165,4 +165,5 @@ collections:
                   - { name: etiqueta, label: "Etiqueta pequeña", widget: string, required: false }
                   - { name: titulo, label: Título, widget: string }
                   - { name: lista, label: "Código de la lista", widget: string, required: false, hint: "Lo que va después de list= en el enlace de la lista (sin &si=...)." }
-                  - { name: video, label: "O código de un solo vídeo", widget: string, required: false, hint: "Si no hay lista: lo que va después de watch?v= o de youtu.be/ (sin ?si=...)." }
+                  - { name: video, label: "Código del vídeo de portada", widget: string, required: false, hint: "Lo que va después de youtu.be/ (sin ?si=...). Su miniatura de YouTube sale como portada y es el vídeo que empieza al pulsar. Si también hay lista, sigue con el resto de la lista." }
+                  - { name: imagen, label: "Portada propia (opcional)", widget: image, required: false, hint: "Solo si quieres otra imagen distinta de la miniatura de YouTube. Mejor horizontal (16:9)." }
