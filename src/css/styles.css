@@ -336,3 +336,4 @@ h3 { font-size: 1.1rem; }
 .instalar div { flex: 1; font-size: .92rem; }
 .instalar .btn { flex: none; }
 button.btn { font-family: inherit; font-size: inherit; cursor: pointer; }
+.instalar .btn[hidden] { display: none; }

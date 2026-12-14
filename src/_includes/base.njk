@@ -119,18 +119,19 @@
 <script>
   if ("serviceWorker" in navigator) window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js"); });
   (function () {
-    var caja = document.getElementById("instalar"), btn = document.getElementById("instalar-btn"), aviso;
+    var caja = document.getElementById("instalar"), btn = document.getElementById("instalar-btn"), txt, aviso;
     var instalada = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
     if (!caja || instalada) return;
+    txt = caja.querySelector(".instalar__txt");
+    // iPhone/iPad (también con "versión de escritorio" activada, que se hace pasar por Mac).
+    var apple = /iphone|ipad|ipod/i.test(navigator.userAgent) || (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+    var pasosApple = "Pulsa el botón Compartir (el cuadrado con la flecha ↑) y luego «Añadir a pantalla de inicio».";
     window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); aviso = e; caja.hidden = false; });
+    if (apple) { txt.textContent = pasosApple; btn.hidden = true; caja.hidden = false; }
     btn.addEventListener("click", function () {
       if (aviso) { aviso.prompt(); aviso.userChoice.then(function () { caja.hidden = true; aviso = null; }); }
+      else { txt.textContent = apple ? pasosApple : "Abre el menú del navegador (⋮) y pulsa «Instalar app» o «Añadir a pantalla de inicio»."; btn.hidden = true; }
     });
-    // iPhone/iPad: no hay botón automático; se explica cómo hacerlo.
-    if (/iphone|ipad|ipod/i.test(navigator.userAgent)) {
-      caja.querySelector(".instalar__txt").textContent = "En Safari pulsa Compartir y luego «Añadir a pantalla de inicio».";
-      btn.hidden = true; caja.hidden = false;
-    }
     window.addEventListener("appinstalled", function () { caja.hidden = true; });
   })();
 </script>
