@@ -125,7 +125,7 @@
     txt = caja.querySelector(".instalar__txt");
     // iPhone/iPad (también con "versión de escritorio" activada, que se hace pasar por Mac).
     var apple = /iphone|ipad|ipod/i.test(navigator.userAgent) || (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-    var pasosApple = "Pulsa el botón Compartir (el cuadrado con la flecha ↑) y luego «Añadir a pantalla de inicio».";
+    var pasosApple = "En Safari pulsa los tres puntos (···) o el botón Compartir (↑), luego «Compartir» si hace falta, y elige «Añadir a pantalla de inicio».";
     window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); aviso = e; caja.hidden = false; });
     if (apple) { txt.textContent = pasosApple; btn.hidden = true; caja.hidden = false; }
     btn.addEventListener("click", function () {
