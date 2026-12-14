@@ -6,7 +6,12 @@
   <title>{{ title or site.titulo_seo }}</title>
   <meta name="description" content="{{ description or site.descripcion_seo }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-  <meta name="theme-color" content="#0b2545">
+  <meta name="theme-color" content="#1565c0">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="{{ site.nombre }}">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <meta property="og:type" content="website">
@@ -18,6 +23,7 @@
   <meta property="og:image" content="{{ site.url }}/img/og.png">
   <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css?v={{ version }}">
+  {% if page.url == "/sin-conexion/" %}<meta name="robots" content="noindex">{% endif %}
   {% if page.url == "/" %}
   <script type="application/ld+json">
   {
@@ -99,11 +105,34 @@
         <a href="/condiciones-de-venta/">Condiciones de venta</a>
       </div>
     </div>
+    <div class="wrap"><div class="instalar" id="instalar" hidden>
+      <img src="/img/app-icon-192.png" alt="" width="44" height="44">
+      <div><strong>Llévanos en tu móvil</strong><br><span class="instalar__txt">Instala {{ site.nombre }} como una app y tennos siempre a mano.</span></div>
+      <button class="btn btn--sm btn--green" type="button" id="instalar-btn">Instalar app</button>
+    </div></div>
     <p class="wrap footer__copy">© {{ "" | year }} {{ site.nombre }}</p>
   </footer>
 
   <a class="wa-float" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Hola, quiero información sobre un servicio técnico' | urlencode }}" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
     <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.3z"/></svg>
   </a>
+<script>
+  if ("serviceWorker" in navigator) window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js"); });
+  (function () {
+    var caja = document.getElementById("instalar"), btn = document.getElementById("instalar-btn"), aviso;
+    var instalada = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+    if (!caja || instalada) return;
+    window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); aviso = e; caja.hidden = false; });
+    btn.addEventListener("click", function () {
+      if (aviso) { aviso.prompt(); aviso.userChoice.then(function () { caja.hidden = true; aviso = null; }); }
+    });
+    // iPhone/iPad: no hay botón automático; se explica cómo hacerlo.
+    if (/iphone|ipad|ipod/i.test(navigator.userAgent)) {
+      caja.querySelector(".instalar__txt").textContent = "En Safari pulsa Compartir y luego «Añadir a pantalla de inicio».";
+      btn.hidden = true; caja.hidden = false;
+    }
+    window.addEventListener("appinstalled", function () { caja.hidden = true; });
+  })();
+</script>
 </body>
 </html>

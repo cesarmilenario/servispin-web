@@ -1,0 +1,27 @@
+---
+permalink: /sw.js
+eleventyExcludeFromCollections: true
+---
+// ServiSpin: permite instalar la web como app. Versión {{ version }}
+const CACHE = "servispin-{{ version }}";
+const OFFLINE = "/sin-conexion/";
+self.addEventListener("install", (e) => {
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll([OFFLINE, "/img/app-icon-192.png"])).then(() => self.skipWaiting()));
+});
+self.addEventListener("activate", (e) => {
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener("fetch", (e) => {
+  const req = e.request, url = new URL(req.url);
+  if (req.method !== "GET" || url.origin !== location.origin || url.pathname.startsWith("/admin")) return;
+  // Páginas: siempre la versión más nueva; sin conexión, la última guardada o un aviso.
+  if (req.mode === "navigate") {
+    e.respondWith(fetch(req).then((r) => { const copia = r.clone(); caches.open(CACHE).then((c) => c.put(req, copia)); return r; })
+      .catch(() => caches.match(req).then((r) => r || caches.match(OFFLINE))));
+    return;
+  }
+  // Estilos, imágenes y letras: se guardan para que la app abra rápido.
+  if (/^\/(css|img|fonts)\//.test(url.pathname)) {
+    e.respondWith(caches.match(req).then((r) => r || fetch(req).then((res) => { if (res.ok) { const copia = res.clone(); caches.open(CACHE).then((c) => c.put(req, copia)); } return res; })));
+  }
+});
