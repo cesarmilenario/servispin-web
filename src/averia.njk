@@ -1,0 +1,57 @@
+---
+layout: base.njk
+pagination:
+  data: averias
+  size: 1
+  alias: g
+permalink: "/{{ g.slug }}/"
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ g.title }}"
+  description: "{{ g.description }}"
+---
+{% set waTexto = "Hola, necesito ayuda: " + g.corto | lower %}
+{% set padre = null %}{% for x in landing %}{% if x.slug == g.servicio %}{% set padre = x %}{% endif %}{% endfor %}
+<section class="hero hero--sm">
+  <div class="wrap">
+    <nav class="migas" aria-label="Estás aquí"><a href="/">Inicio</a> › <a href="/{{ g.servicio }}/">{{ padre.corto }}</a> › <span>{{ g.corto }}</span></nav>
+    <h1>{{ g.h1 }}</h1>
+    <p class="lead">{{ g.intro }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap texto">
+    <h2>Causas más habituales</h2>
+    <ul>{% for c in g.causas %}<li>{{ c }}</li>{% endfor %}</ul>
+    <h2>Qué puedes revisar tú</h2>
+    <ol>{% for r in g.revisar %}<li>{{ r }}</li>{% endfor %}</ol>
+    <h2>Cuándo llamar a un técnico</h2>
+    <p>{{ g.llamar }}</p>
+    <p>No desmontes el aparato ni toques piezas eléctricas.</p>
+  </div>
+</section>
+
+<section class="hero hero--sm">
+  <div class="wrap">
+    <h2 style="color:#fff">¿Sigue sin funcionar? Vamos a tu casa</h2>
+    {% if site.visita and site.visita.precio %}<p class="visita"><strong>{{ site.visita.precio }}</strong> {{ site.visita.texto }}{% if site.garantia %}<br>🛡️ {{ site.garantia }}{% endif %}</p>{% endif %}
+    <div class="hero__btns hero__btns--3">
+      {% if site.calcom %}<a class="btn btn--green" href="https://cal.com/{{ site.calcom }}/{{ g.reserva }}" target="_blank" rel="noopener" data-cal-namespace="citas" data-cal-link="{{ site.calcom }}/{{ g.reserva }}" data-cal-config='{"layout":"month_view"}'>Reservar cita online</a>{% endif %}
+      <a class="btn btn--wa" href="https://wa.me/{{ site.whatsapp }}?text={{ waTexto | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn--outline" href="tel:+34{{ site.telefono }}">Llamar {{ site.telefono }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Otras averías</h2>
+    <ul class="otros">
+      {% for o in averias %}{% if o.slug != g.slug %}<li><a href="/{{ o.slug }}/">{{ o.corto }}</a></li>{% endif %}{% endfor %}
+      <li><a href="/{{ g.servicio }}/">{{ padre.h1 | replace(" a domicilio en Gran Canaria", "") }}</a></li>
+    </ul>
+  </div>
+</section>
+
+{% if site.calcom %}{% include "cal.njk" %}{% endif %}

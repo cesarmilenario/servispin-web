@@ -20,6 +20,14 @@
     ],
     "faq": [
       {
+        "q": "¿Cuánto cuesta la visita?",
+        "a": "Desde 25 €, según la zona y la distancia. Si aceptas la reparación, ese importe se descuenta del total. Pregúntanos por WhatsApp el precio para tu municipio."
+      },
+      {
+        "q": "¿Las reparaciones tienen garantía?",
+        "a": "Sí, 45 días de garantía en mano de obra."
+      },
+      {
         "q": "¿Merece la pena reparar mi lavadora?",
         "a": "Depende de la avería y de los años que tenga. Primero la revisamos y te damos presupuesto. Si no compensa repararla, te lo decimos con sinceridad y, si quieres, te conseguimos una lavadora nueva."
       },
@@ -54,6 +62,14 @@
     ],
     "faq": [
       {
+        "q": "¿Cuánto cuesta la visita?",
+        "a": "Desde 25 €, según la zona y la distancia. Si aceptas la reparación, ese importe se descuenta del total. Pregúntanos por WhatsApp el precio para tu municipio."
+      },
+      {
+        "q": "¿Las reparaciones tienen garantía?",
+        "a": "Sí, 45 días de garantía en mano de obra."
+      },
+      {
         "q": "¿Por qué mi secadora tarda tanto en secar?",
         "a": "Lo más habitual es que los filtros o el condensador estén obstruidos. Si después de limpiarlos sigue igual, puede ser un sensor, la resistencia o la bomba de calor, y conviene revisarla."
       },
@@ -87,6 +103,14 @@
       "Muestra un código de error"
     ],
     "faq": [
+      {
+        "q": "¿Cuánto cuesta la visita?",
+        "a": "Desde 25 €, según la zona y la distancia. Si aceptas la reparación, ese importe se descuenta del total. Pregúntanos por WhatsApp el precio para tu municipio."
+      },
+      {
+        "q": "¿Las reparaciones tienen garantía?",
+        "a": "Sí, 45 días de garantía en mano de obra."
+      },
       {
         "q": "¿Por qué mi lavavajillas no desagua?",
         "a": "Suele deberse a un filtro obstruido, a la manguera de desagüe doblada o a la bomba de desagüe. Si el filtro está limpio y sigue sin desaguar, es momento de revisarlo."

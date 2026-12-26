@@ -10,4 +10,7 @@ eleventyExcludeFromCollections: true
 {%- for l in landing %}
   <url><loc>{{ site.url }}/{{ l.slug }}/</loc></url>
 {%- endfor %}
+{%- for g in averias %}
+  <url><loc>{{ site.url }}/{{ g.slug }}/</loc></url>
+{%- endfor %}
 </urlset>

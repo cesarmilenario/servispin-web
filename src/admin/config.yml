@@ -53,6 +53,13 @@ collections:
               - { name: subtitulo, label: Texto bajo el título, widget: text }
               - { name: puntos, label: Puntos destacados, widget: list, field: { name: punto, label: Punto, widget: string } }
               - { name: imagen, label: "Imagen de fondo (opcional)", widget: image, required: false, hint: "Mejor una foto apaisada. Se le pone un velo azul encima para que el texto se lea bien." }
+              - { name: foto, label: "Foto redonda del técnico (opcional)", widget: image, required: false, hint: "Mejor cuadrada. Si la dejas vacía, sale el logo." }
+          - name: visita
+            label: "Precio de la visita"
+            widget: object
+            fields:
+              - { name: precio, label: "Precio (ej. Visita desde 25 €)", widget: string, required: false, hint: "Si lo dejas vacío, no se muestra. Si lo cambias, revisa también los servicios y las preguntas frecuentes." }
+              - { name: texto, label: "Aclaración", widget: string, required: false }
           - { name: servicios_imagen, label: "Imagen sobre los servicios (opcional)", widget: image, required: false, hint: "Mejor una foto ancha. Si la dejas vacía, no se muestra." }
           - name: servicios
             label: Servicios
@@ -62,6 +69,7 @@ collections:
               - { name: nombre, label: Nombre, widget: string }
               - { name: descripcion, label: Descripción, widget: text }
               - { name: precio, label: "Precio (opcional)", widget: string, required: false }
+              - { name: nota_precio, label: "Nota de precio (opcional)", widget: string, required: false, hint: "Ej.: Visita desde 25 €. Se descuenta al reparar." }
               - { name: pago_url, label: "Enlace de pago (opcional)", widget: string, required: false, hint: "Si lo rellenas, sale un botón 'Pagar' en este servicio." }
               - { name: reserva, label: "Enlace del servicio en la agenda", widget: string, required: false, hint: "Lo que va después de cal.com/servispin/ (ej.: reparacion-de-lavadora). Con esto, el botón Reservar abre directamente el calendario de este servicio." }
               - { name: pagina, label: "Página propia del servicio (no tocar)", widget: hidden, required: false }

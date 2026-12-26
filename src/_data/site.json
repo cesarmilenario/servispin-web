@@ -13,18 +13,23 @@
     "activo": true,
     "destacado": "Nuevo:",
     "texto": "Asistencia técnica por videollamada · Te guiamos en directo desde donde estés, sin visita a domicilio",
-    "enlace": "#reservar",
+    "enlace": "/asistencia-tecnica-remota/",
     "enlace_texto": "Saber más →"
   },
   "hero": {
     "titulo": "Servicio técnico de electrodomésticos a domicilio en Gran Canaria",
-    "subtitulo": "Reparamos e instalamos tu lavadora, secadora o lavavajillas en casa. Reserva tu cita online en un minuto y te confirmamos al momento.",
+    "subtitulo": "Reparamos e instalamos tu lavadora, secadora o lavavajillas en casa. Reserva tu cita online en un minuto y te la confirmamos por email.",
     "puntos": [
       "Servicio a domicilio",
       "Todos los municipios de Gran Canaria",
       "Todas las marcas"
     ],
-    "imagen": "/img/portada-lavadora.webp"
+    "imagen": "/img/portada-lavadora.webp",
+    "foto": "/img/cesar-perfil.jpg"
+  },
+  "visita": {
+    "precio": "Visita desde 25 €",
+    "texto": "Según la zona. Se descuenta si haces la reparación."
   },
   "servicios": [
     {
@@ -34,7 +39,8 @@
       "precio": "",
       "pago_url": "",
       "reserva": "reparacion-de-lavadora",
-      "pagina": "/reparacion-lavadoras-gran-canaria/"
+      "pagina": "/reparacion-lavadoras-gran-canaria/",
+      "nota_precio": "Visita desde 25 €, según la zona. Se descuenta al reparar."
     },
     {
       "nombre": "Reparación de secadora",
@@ -43,7 +49,8 @@
       "precio": "",
       "pago_url": "",
       "reserva": "reparacion-de-secadora",
-      "pagina": "/reparacion-secadoras-gran-canaria/"
+      "pagina": "/reparacion-secadoras-gran-canaria/",
+      "nota_precio": "Visita desde 25 €, según la zona. Se descuenta al reparar."
     },
     {
       "nombre": "Reparación de lavavajillas",
@@ -52,7 +59,8 @@
       "precio": "",
       "pago_url": "",
       "reserva": "reparacion-lavavajillas",
-      "pagina": "/reparacion-lavavajillas-gran-canaria/"
+      "pagina": "/reparacion-lavavajillas-gran-canaria/",
+      "nota_precio": "Visita desde 25 €, según la zona. Se descuenta al reparar."
     },
     {
       "nombre": "Instalación de lavadora",
@@ -69,7 +77,8 @@
       "descripcion": "Revisamos tu electrodoméstico, te explicamos qué le pasa y te damos presupuesto antes de reparar.",
       "precio": "",
       "pago_url": "",
-      "reserva": "diagnostico"
+      "reserva": "diagnostico",
+      "nota_precio": "Visita desde 25 €, según la zona. Se descuenta al reparar."
     },
     {
       "nombre": "Mantenimiento preventivo",
@@ -89,7 +98,8 @@
         "Elige día y hora",
         "Rellena tus datos y paga 20 €",
         "Te confirmamos la cita y te enviamos el enlace de la videollamada"
-      ]
+      ],
+      "pagina": "/asistencia-tecnica-remota/"
     }
   ],
   "destacados": [
@@ -106,7 +116,7 @@
       "texto": "en Google"
     }
   ],
-  "garantia": "",
+  "garantia": "45 días de garantía en mano de obra",
   "google_nota": "4,7",
   "google_opiniones": "82",
   "testimonios": [
@@ -256,8 +266,16 @@
       "respuesta": "Puedes reservar online eligiendo servicio, día y hora, escribirnos por WhatsApp o llamarnos. Te confirmamos la cita por email."
     },
     {
+      "pregunta": "¿Cuánto cuesta la visita?",
+      "respuesta": "Desde 25 €, según la zona y la distancia. Si aceptas la reparación, ese importe se descuenta del total. Pregúntanos por WhatsApp el precio para tu municipio."
+    },
+    {
       "pregunta": "¿Me dais presupuesto antes de reparar?",
       "respuesta": "Sí. Primero revisamos el equipo, te explicamos qué le pasa y te damos presupuesto. No reparamos nada sin que lo aceptes."
+    },
+    {
+      "pregunta": "¿Las reparaciones tienen garantía?",
+      "respuesta": "Sí, 45 días de garantía en mano de obra."
     },
     {
       "pregunta": "¿Atendéis los domingos?",

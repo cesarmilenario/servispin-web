@@ -346,3 +346,18 @@ button.btn { font-family: inherit; font-size: inherit; cursor: pointer; }
 .guia__pasos small { color: var(--muted); }
 .guia__fin { font-weight: 600; margin: 0 0 14px; }
 .guia strong { color: var(--blue-d); } .guia h2 { color: var(--blue-d); } .guia, .guia p, .guia div { color: var(--navy); }
+
+/* Precio de la visita, videollamada y guías de averías */
+.hero .visita { max-width: 640px; margin: 0 auto 18px; padding: 10px 16px; border-radius: 12px; background: rgba(8,28,58,.35); border: 1px solid rgba(110,231,183,.6); color: #fff; text-align: center; }
+.hero .visita strong { color: #6ee7b7; font-size: 1.1rem; }
+.servicio .nota-precio { margin: 12px 0 0; font-weight: 700; font-size: .92rem; color: var(--navy); }
+.servicio .servicio__mas { align-self: flex-start; margin-top: 10px; background: #fff; }
+.guias { margin: 16px 0 0; }
+.texto { max-width: 760px; }
+.texto h2 { margin-top: 1.4em; }
+.texto h2:first-child { margin-top: 0; }
+.texto li { margin: 6px 0; }
+.hero__foto { display: block; width: 104px; height: 104px; margin: 0 auto; border-radius: 50%; object-fit: cover; border: 3px solid #6ee7b7; }
+.hero__cesar { margin: 6px 0 14px; font-weight: 700; }
+@media (max-width: 560px) { .hero__foto { width: 76px; height: 76px; } .hero__cesar { margin: 4px 0 8px; font-size: .95rem; } }
+.hero .stats .stats__g { color: #fff !important; }

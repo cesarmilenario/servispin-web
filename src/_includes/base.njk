@@ -72,8 +72,8 @@
       </a>
       <nav class="nav" aria-label="Principal">
         <a href="/#servicios">Servicios</a>
-        {% if site.venta and site.venta.activo %}<a href="/#venta">Venta</a>{% endif %}
         {% if site.testimonios.length %}<a href="/#opiniones">Opiniones</a>{% endif %}
+        {% if site.venta and site.venta.activo %}<a href="/#venta">Venta</a>{% endif %}
         <a href="/#zona">Zona</a>
         <a href="/#contacto">Contacto</a>
         <a class="btn btn--sm btn--green" href="/#reservar">Agendar cita</a>
@@ -98,6 +98,7 @@
       </div>
       <div>
         {% for o in landing %}<a href="/{{ o.slug }}/">{{ o.h1 | replace(" a domicilio en Gran Canaria", "") }}</a><br>{% endfor %}
+        <a href="/asistencia-tecnica-remota/">Asistencia por videollamada</a>
       </div>
       <div>
         <a href="/aviso-legal/">Aviso legal</a><br>

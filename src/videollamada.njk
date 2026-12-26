@@ -1,0 +1,48 @@
+---
+layout: base.njk
+permalink: /asistencia-tecnica-remota/
+title: "Asistencia técnica por videollamada | ServiSpin"
+description: "Videollamada de 20 minutos con un técnico de lavadoras, secadoras y lavavajillas por 20 €. Elige día y hora, enséñanos el aparato con el móvil y te guiamos en directo."
+---
+{% set s = null %}{% for x in site.servicios %}{% if x.icono == "remoto" %}{% set s = x %}{% endif %}{% endfor %}
+{% set waTexto = "Hola, quiero información sobre la asistencia por videollamada" %}
+<section class="hero hero--sm">
+  <div class="wrap">
+    <nav class="migas" aria-label="Estás aquí"><a href="/">Inicio</a> › <a href="/#servicios">Servicios</a> › <span>Videollamada</span></nav>
+    <h1>Asistencia técnica por videollamada</h1>
+    <p class="lead">{{ s.descripcion }} Tú nos enseñas el aparato con la cámara del móvil y te guiamos en directo, estés donde estés.</p>
+    <p class="visita"><strong>{{ s.precio }}</strong> · 20 minutos · Se paga al reservar, con tarjeta o PayPal</p>
+    <div class="hero__btns">
+      {% if site.calcom and s.reserva %}<a class="btn btn--green" href="https://cal.com/{{ site.calcom }}/{{ s.reserva }}" target="_blank" rel="noopener" data-cal-namespace="citas" data-cal-link="{{ site.calcom }}/{{ s.reserva }}" data-cal-config='{"layout":"month_view"}'>Reservar y pagar {{ s.precio }}</a>{% endif %}
+      <a class="btn btn--wa" href="https://wa.me/{{ site.whatsapp }}?text={{ waTexto | urlencode }}" target="_blank" rel="noopener">Tengo una duda</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two">
+    <div>
+      <h2>Cómo funciona</h2>
+      <ol class="steps steps--col">{% for p in s.pasos_reserva %}<li>{{ p }}</li>{% endfor %}<li>A la hora acordada, entras en el enlace (Google Meet) desde el móvil</li></ol>
+    </div>
+    <div>
+      <h2>Ten a mano</h2>
+      <ul class="lista-ok">
+        <li>La marca y el modelo del aparato</li>
+        <li>El código de error, si aparece alguno</li>
+        <li>El móvil con batería y buena conexión</li>
+        <li>Espacio y luz para enseñarnos el aparato</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <h2>¿Cuándo es mejor una visita?</h2>
+    <p>Si hay que cambiar una pieza, si huele a quemado o si salta la luz de casa, hace falta ir a verlo. Desenchufa el aparato y pide una visita a domicilio en Gran Canaria.</p>
+    <p><a class="btn" href="/#reservar">Pedir visita a domicilio</a></p>
+  </div>
+</section>
+
+{% if site.calcom %}{% include "cal.njk" %}{% endif %}

@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "lavadora-no-desagua",
+    "servicio": "reparacion-lavadoras-gran-canaria",
+    "icono": "lavadora",
+    "reserva": "reparacion-de-lavadora",
+    "corto": "Lavadora que no desagua",
+    "title": "Mi lavadora no desagua: causas y qué hacer | ServiSpin",
+    "description": "¿La lavadora se queda con agua dentro? Causas más habituales, qué puedes revisar tú con seguridad y cuándo llamar a un técnico en Gran Canaria.",
+    "h1": "Mi lavadora no desagua: qué puede ser y qué hacer",
+    "intro": "Si el tambor se queda con agua al terminar, muchas veces es una obstrucción que puedes comprobar tú antes de llamar.",
+    "causas": [
+      "Filtro de la bomba obstruido por pelusas, monedas u horquillas",
+      "Manguera de desagüe doblada, aplastada o atascada",
+      "Desagüe de la pared obstruido",
+      "Bomba de desagüe averiada o bloqueada",
+      "Fallo en el sensor de nivel de agua, el cableado o la placa"
+    ],
+    "revisar": [
+      "Apaga la lavadora, desenchúfala y cierra el grifo.",
+      "Si el agua está caliente, espera a que se enfríe.",
+      "Mira que la manguera de desagüe no esté doblada ni aplastada.",
+      "Pon toallas y un recipiente bajo. Abre el filtro poco a poco, porque saldrá agua, límpialo y ciérralo bien.",
+      "Haz un programa corto de prueba y comprueba que no haya fugas."
+    ],
+    "llamar": "Si el filtro y la manguera están limpios y sigue sin vaciar, si la bomba hace un zumbido o no suena, o si salta la luz de casa."
+  },
+  {
+    "slug": "lavadora-no-centrifuga",
+    "servicio": "reparacion-lavadoras-gran-canaria",
+    "icono": "lavadora",
+    "reserva": "reparacion-de-lavadora",
+    "corto": "Lavadora que no centrifuga",
+    "title": "Mi lavadora no centrifuga: causas y qué hacer | ServiSpin",
+    "description": "¿La ropa sale empapada? Por qué una lavadora no centrifuga, qué puedes comprobar en casa y cuándo conviene avisar a un técnico en Gran Canaria.",
+    "h1": "Mi lavadora no centrifuga: qué puede ser y qué hacer",
+    "intro": "Si la ropa sale empapada, no siempre es una avería: a veces es la carga, el programa o que la lavadora no ha podido vaciar el agua.",
+    "causas": [
+      "Carga mal repartida o una sola prenda pesada",
+      "Programa con centrifugado reducido o anulado",
+      "La lavadora no desagua y por eso no centrifuga",
+      "Escobillas del motor gastadas, en los motores que las llevan",
+      "Correa suelta o rota, en los modelos que la llevan",
+      "Amortiguadores gastados, cierre de la puerta o placa electrónica"
+    ],
+    "revisar": [
+      "Comprueba qué velocidad de centrifugado tiene el programa elegido.",
+      "Reparte la ropa. Si es una prenda sola y pesada, añade alguna más.",
+      "Mira si queda agua en el tambor. Si queda, el problema es de desagüe.",
+      "Comprueba que la lavadora esté nivelada y no baile.",
+      "Prueba un programa de solo centrifugado."
+    ],
+    "llamar": "Si con la carga bien repartida y sin agua dentro sigue sin centrifugar, si huele a quemado o si da golpes fuertes. En ese caso, deja de usarla y desenchúfala."
+  },
+  {
+    "slug": "secadora-no-calienta",
+    "servicio": "reparacion-secadoras-gran-canaria",
+    "icono": "secadora",
+    "reserva": "reparacion-de-secadora",
+    "corto": "Secadora que no calienta",
+    "title": "Mi secadora no calienta: causas y qué hacer | ServiSpin",
+    "description": "¿La secadora gira pero la ropa sale húmeda? Causas habituales, qué puedes limpiar tú y cuándo llamar a un técnico en Gran Canaria.",
+    "h1": "Mi secadora no calienta: qué puede ser y qué hacer",
+    "intro": "Si la secadora gira pero la ropa sale fría o húmeda, empieza por los filtros: la falta de aire es una causa muy habitual.",
+    "causas": [
+      "Filtro de pelusas o condensador obstruido",
+      "Programa de aire frío o nivel de secado bajo",
+      "Termostato o protector térmico que ha saltado",
+      "Resistencia averiada, en los modelos que la llevan",
+      "Fallo en el circuito de la bomba de calor",
+      "Sensor de humedad sucio o averiado"
+    ],
+    "revisar": [
+      "Comprueba que el programa elegido no sea de aire frío.",
+      "Apaga y desenchufa la secadora y deja que se enfríe.",
+      "Limpia el filtro de pelusas y vacía el depósito de agua.",
+      "Si tu modelo tiene condensador extraíble, límpialo como indica el manual.",
+      "Deja espacio libre delante de las rejillas de ventilación."
+    ],
+    "llamar": "Si con los filtros limpios sigue sin calentar, se para sola o huele a quemado. No anules ni puentees el protector térmico: evita un incendio."
+  },
+  {
+    "slug": "lavavajillas-no-desagua",
+    "servicio": "reparacion-lavavajillas-gran-canaria",
+    "icono": "lavavajillas",
+    "reserva": "reparacion-lavavajillas",
+    "corto": "Lavavajillas que no desagua",
+    "title": "Mi lavavajillas no desagua: causas y qué hacer | ServiSpin",
+    "description": "¿Queda agua en el fondo del lavavajillas? Causas más habituales, qué puedes revisar tú y cuándo llamar a un técnico en Gran Canaria.",
+    "h1": "Mi lavavajillas no desagua: qué puede ser y qué hacer",
+    "intro": "Un poco de agua en la zona del filtro puede ser normal. Si cubre el fondo de la cuba, el lavavajillas no está vaciando bien.",
+    "causas": [
+      "Filtro lleno de restos de comida",
+      "Manguera de desagüe doblada u obstruida",
+      "Sifón del fregadero atascado",
+      "Un cristal o un hueso que bloquea la bomba",
+      "Bomba de desagüe averiada"
+    ],
+    "revisar": [
+      "Apaga el lavavajillas y desenchúfalo.",
+      "Saca el agua con un recipiente y una esponja. Ten cuidado, puede haber cristales.",
+      "Desmonta el filtro, lávalo con agua y un cepillo y vuelve a colocarlo bien.",
+      "Comprueba que la manguera no esté doblada detrás del mueble.",
+      "Mira si el fregadero también traga mal: el atasco puede estar en el sifón."
+    ],
+    "llamar": "Si el filtro, la manguera y el sifón están limpios y sigue quedando agua, si la bomba no suena o si hay agua debajo del aparato."
+  }
+]
