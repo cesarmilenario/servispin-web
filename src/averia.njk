@@ -17,24 +17,6 @@ eleventyComputed:
     <nav class="migas" aria-label="Estás aquí"><a href="/">Inicio</a> › <a href="/{{ g.servicio }}/">{{ padre.corto }}</a> › <span>{{ g.corto }}</span></nav>
     <h1>{{ g.h1 }}</h1>
     <p class="lead">{{ g.intro }}</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap texto">
-    <h2>Causas más habituales</h2>
-    <ul>{% for c in g.causas %}<li>{{ c }}</li>{% endfor %}</ul>
-    <h2>Qué puedes revisar tú</h2>
-    <ol>{% for r in g.revisar %}<li>{{ r }}</li>{% endfor %}</ol>
-    <h2>Cuándo llamar a un técnico</h2>
-    <p>{{ g.llamar }}</p>
-    <p>No desmontes el aparato ni toques piezas eléctricas.</p>
-  </div>
-</section>
-
-<section class="hero hero--sm">
-  <div class="wrap">
-    <h2 style="color:#fff">¿Sigue sin funcionar? Vamos a tu casa</h2>
     {% if site.visita and site.visita.precio %}<p class="visita"><strong>{{ site.visita.precio }}</strong> {{ site.visita.texto }}{% if site.garantia %}<br>🛡️ {{ site.garantia }}{% endif %}</p>{% endif %}
     <div class="hero__btns hero__btns--3">
       {% if site.calcom %}<a class="btn btn--green" href="https://cal.com/{{ site.calcom }}/{{ g.reserva }}" target="_blank" rel="noopener" data-cal-namespace="citas" data-cal-link="{{ site.calcom }}/{{ g.reserva }}" data-cal-config='{"layout":"month_view"}'>Reservar cita online</a>{% endif %}
@@ -43,6 +25,23 @@ eleventyComputed:
     </div>
   </div>
 </section>
+
+<section class="section">
+  <div class="wrap texto">
+    <h2>Causas más habituales</h2>
+    <ul>{% for c in g.causas %}<li>{{ c }}</li>{% endfor %}</ul>
+    <h2>Qué hacer ahora</h2>
+    <ul>{% for r in g.ahora %}<li>{{ r }}</li>{% endfor %}</ul>
+    <h2>Qué hacemos en la visita</h2>
+    <ol>
+      <li>Revisamos el aparato en tu casa y localizamos la avería.</li>
+      <li>Te explicamos qué le pasa y te damos presupuesto. No reparamos nada sin que lo aceptes.</li>
+      <li>Si aceptas, lo reparamos y te descontamos el importe de la visita.</li>
+    </ol>
+  </div>
+</section>
+
+{% include "opiniones.njk" %}
 
 <section class="section">
   <div class="wrap">

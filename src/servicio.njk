@@ -31,7 +31,7 @@ eleventyComputed:
       <h2>{{ l.titulo_lista or "Averías que reparamos" }}</h2>
       <ul class="lista-ok">{% for a in l.averias %}<li>{{ a }}</li>{% endfor %}</ul>
       {% set guias = [] %}{% for g in averias %}{% if g.servicio == l.slug %}{% set guias = (guias.push(g), guias) %}{% endif %}{% endfor %}
-      {% if guias.length %}<p class="guias"><strong>Guías útiles:</strong> {% for g in guias %}<a href="/{{ g.slug }}/">{{ g.corto }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+      {% if guias.length %}<p class="guias"><strong>Averías frecuentes:</strong> {% for g in guias %}<a href="/{{ g.slug }}/">{{ g.corto }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
     </div>
     <div>
       <h2>Cómo trabajamos</h2>
